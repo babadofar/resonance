@@ -1,0 +1,51 @@
+# Resonance
+
+**A place to think, before being told what to think.**
+
+Resonance is an open-source environment for encountering philosophy, beginning with the surviving fragments of Heraclitus. It invites readers to juxtapose fragments, notice tensions, ask their own questions, and—only when they choose—explore other interpretations.
+
+The ambition is not to deliver philosophical answers. It is to cultivate the conditions for independent philosophical thought.
+
+## The experience
+
+1. Encounter one, two or three fragments without imposed commentary.
+2. Remain with them, shuffle one or more, or capture an optional private thought.
+3. When ready, choose to reveal textual context, scholarly readings, or other readers' interpretations.
+4. Return to earlier encounters and reconsider a thought without erasing its history.
+5. Optionally publish a contribution to the **Agora** (future phase).
+
+There are no compulsory written answers, grades, engagement streaks, or popularity rankings. Silence is a legitimate outcome.
+
+## Core principles
+
+- **Encounter before explanation** — independent reflection is possible before commentary.
+- **Reflection without obligation** — thoughts need not be recorded or justified.
+- **Chance matters** — genuine random juxtaposition is always available.
+- **Private by default** — personal notes remain on the device unless deliberately published.
+- **Scholarship is traceable** — distinguish ancient text, translation, scholarly argument, reader contribution, and AI suggestion.
+- **AI is optional** — any interlocutor should challenge thought, not replace it.
+- **Progress is not compulsory** — the reader can leave at any point.
+
+See [the manifesto](docs/MANIFESTO.md), [product vision](docs/PRODUCT_VISION.md), and [design principles](docs/DESIGN_PRINCIPLES.md).
+
+## Where the project stands
+
+The original standalone HTML prototype has been tested on Android. The next milestone is **The First Encounter**: a carefully designed, accessible, offline-capable, local-first web experience with a small verified Heraclitus corpus. It does not require user accounts, a backend, or AI.
+
+The proposed production direction is **SvelteKit + TypeScript** for the client experience; **IndexedDB** for the private notebook; an optional **Rust/Axum** service and **PostgreSQL** for a later public Agora. These are engineering decisions subject to review—not philosophical commitments.
+
+See [roadmap](docs/ROADMAP.md) and [architecture](docs/ARCHITECTURE.md).
+
+## Development
+
+This repository starts with foundational documents. No framework has been scaffolded yet. Coding agents should read [AGENTS.md](AGENTS.md) and [CLAUDE.md](CLAUDE.md) before making changes.
+
+Contributions should preserve philosophical autonomy, accessibility, privacy, and textual integrity. Do not add AI-generated "original Greek" or unverified quotations to the corpus.
+
+## Source and rights
+
+Kahn's *The Art and Thought of Heraclitus* (1979) is a major methodological inspiration—particularly linguistic density and resonance—but its translations and commentary are **not** assumed freely reusable. Corpus entries must include provenance, numbering systems, translation credit, and rights status. See [scholarly integrity](docs/SCHOLARLY_INTEGRITY.md).
+
+## License
+
+License selection is pending. Do not assume that the software, corpus, or scholarly translations all share the same license.
