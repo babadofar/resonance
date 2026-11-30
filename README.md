@@ -48,4 +48,9 @@ Kahn's *The Art and Thought of Heraclitus* (1979) is a major methodological insp
 
 ## License
 
-License selection is pending. Do not assume that the software, corpus, or scholarly translations all share the same license.
+- **Software:** [Apache License 2.0](LICENSE).
+- **Documentation and project-authored corpus material:** [CC BY-SA 4.0](LICENSE-docs).
+- **Third-party Greek texts and translations:** per-record rights, recorded in each corpus entry.
+- **Reader contributions (future Agora):** to be decided.
+
+Do not assume that the software, corpus, or scholarly translations all share the same license. See [ADR-0002](docs/adr/0002-licensing-per-layer.md).
