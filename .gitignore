@@ -1,0 +1,21 @@
+# JavaScript / Svelte
+node_modules/
+.svelte-kit/
+build/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+
+# Rust
+target/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local private exports
+*.notebook.private.json
