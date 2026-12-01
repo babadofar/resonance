@@ -19,3 +19,6 @@ target/
 
 # Local private exports
 *.notebook.private.json
+
+# Python
+__pycache__/

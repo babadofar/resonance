@@ -1,0 +1,2408 @@
+{
+  "about": "Machine extraction of the Heraclitus fragments from Arthur Fairbanks, The First Philosophers of Greece (London: Kegan Paul, Trench, Trübner & Co., 1898), as transcribed by the Online Distributed Proofreading Team for Project Gutenberg (eBook #78670). Fairbanks states (Preface) that his Greek text of Herakleitos is based on Bywater's edition, differing in minor details indicated in his notes. Numbers are Fairbanks's. Only NFC normalisation and whitespace joining were applied. 'commentary' is Fairbanks's interpretation and is not translation.",
+  "source": {
+    "gutenberg_ebook": "https://www.gutenberg.org/ebooks/78670",
+    "file_sha256": "9e98b6493ae4940eef68e66b86ace3416da8966cd776d9c1e2d30c8c17b79978",
+    "scan_url_template": "https://archive.org/details/firstphilosopher00fair/page/{page}/mode/1up"
+  },
+  "fragments": [
+    {
+      "fairbanks_number": "1",
+      "spurious": false,
+      "greek": {
+        "text": "οὐκ ἐμεῦ ἀλλὰ τοῦ λόγου ἀκούσαντας ὁμολογέειν σοφόν ἐστι, ἓν πάντα εἶναι.",
+        "pages": [
+          "24"
+        ]
+      },
+      "sources_note": "Hipp. Ref. haer. ix. 9 (cf. Philo, Leg. all. iii. 3, p. 88).",
+      "critical_notes": [
+        "λόγου Bernays, δόγματος MS., Bgk.: εἶναι Miller, εἰδέναι MS., Bern. Bgk."
+      ],
+      "translation": {
+        "text": "Not on my authority, but on that of truth, it is wise for you to accept the fact that all things are one.",
+        "pages": [
+          "25"
+        ]
+      },
+      "commentary": [
+        "Hippolytos quotes this with Fragment 45, to show that Herakleitos taught the underlying unity of all things. On the word λόγος (meaning both discourse and the truth the discourse contains), v. Zeller, i. 630, n. 1."
+      ]
+    },
+    {
+      "fairbanks_number": "2",
+      "spurious": false,
+      "greek": {
+        "text": "τοῦ δὲ λόγου τοῦδ’ ἐόντος αἰεὶ ἀξύνετοι γίνονται ἄνθρωποι καὶ πρόσθεν ἢ ἀκοῦσαι καὶ ἀκούσαντες τὸ πρῶτον. γινομένων γὰρ πάντων κατὰ τὸν λόγον τόνδε ἀπείροισι ἐοίκασι πειρώμενοι καὶ ἐπέων καὶ ἔργων τοιουτέων ὁκοίων ἐγὼ διηγεῦμαι, διαιρέων ἕκαστον κατὰ φύσιν καὶ φράζων ὅκως ἔχει. τοὺς δὲ ἄλλους ἀνθρώπους λανθάνει ὁκόσα ἐγερθέντες ποιέουσι, ὅκωσπερ ὁκόσα εὕδοντες ἐπιλανθάνονται.",
+        "pages": [
+          "24"
+        ]
+      },
+      "sources_note": "Sext. Emp. adv. math. vii. 132; (except last clause) Hipp. Ref. haer. ix. 9. In part: Arist. Rhet. iii. 5, 1407 b 14; Clem. Al. Strom. v. 14, p. 716 (= Euseb. P. E. xiii. 13, p. 680); Amelius in Euseb. P. E. xi. 19, p. 540. (and elsewhere). Cf. Philo, Quis rer. div. haer. 43, p. 505; Joh. Sic. in Walz, Rhett. Gr. vi. p. 95.",
+      "critical_notes": [
+        "τοῦ δέοντος vulg. except Sext. Emp.: ξετοὶ (for ἀξύνετοι) MS. Hipp.: ἀπείροισι Bern., ἄπειροι εἰσὶν Hipp., ἄπειροι Sext. Emp."
+      ],
+      "translation": {
+        "text": "This truth, though it always exists, men do not understand, as well before they hear it as when they hear it for the first time. For although all things happen in accordance with this truth, men seem unskilled indeed when they make trial of words and matters such as I am setting forth, in my effort to discriminate each thing according to its nature, and to tell what its state is. But other men fail to notice what they do when awake, in the same manner that they forget what they do when asleep.",
+        "pages": [
+          "25"
+        ]
+      },
+      "commentary": [
+        "Hippolytos quotes this passage with reference to a universal all-pervading reason."
+      ]
+    },
+    {
+      "fairbanks_number": "3",
+      "spurious": false,
+      "greek": {
+        "text": "ἀξύνετοι ἀκούσαντες κωφοῖσι ἐοίκασι· φάτις αὐτοῖσι μαρτυρέει παρεόντας ἀπεῖναι.",
+        "pages": [
+          "24"
+        ]
+      },
+      "sources_note": "Clem. Al. Strom. v. 14, p. 718 (Euseb. P. E. xiii. 13, p. 681); Theod. Ther. i. 13, 49: ἀπιέναι MS. Clem.",
+      "translation": {
+        "text": "Those who hear without the power to understand are like deaf men; the proverb holds true of them—‘Present, they are absent.’",
+        "pages": [
+          "25"
+        ]
+      },
+      "commentary": [
+        "Quoted by Clement in illustration of Ev. Luc. xiv. 35."
+      ]
+    },
+    {
+      "fairbanks_number": "4",
+      "spurious": false,
+      "greek": {
+        "text": "κακοὶ μάρτυρες ἀνθρώποισι ὀφθαλμοὶ καὶ ὦτα, βαρβάρους ψυχὰς ἐχόντων.",
+        "pages": [
+          "24"
+        ]
+      },
+      "sources_note": "Sext. Emp. adv. math. viii. 126; Stob. Flor. iv. 56; cf. Diog. Laer. ix. 7.",
+      "translation": {
+        "text": "Eyes and ears are bad witnesses for men, since their souls lack understanding.",
+        "pages": [
+          "25"
+        ]
+      },
+      "commentary": [
+        "Sextus Emp. interprets this as meaning ‘rude souls trust the irrational senses.’ Cf. Zeller, i. 716, n. 5."
+      ]
+    },
+    {
+      "fairbanks_number": "5",
+      "spurious": false,
+      "greek": {
+        "text": "οὐ φρονέουσι τοιαῦτα πολλοὶ ὁκόσοισι ἐγκυρέουσι οὐδὲ μαθόντες γινώσκουσι, ἑωυτοῖσι δὲ δοκέουσι.",
+        "pages": [
+          "24"
+        ]
+      },
+      "sources_note": "Clem. Al. Strom. ii. 2, p. 432; cf. M. Antoninus, iv. 46.",
+      "critical_notes": [
+        "ὁκόσοις Gataker, ὁκόσοι vulg.: ἐγκυρέουσι Schuster, ἐγκυρσεύουσιν vulg."
+      ],
+      "translation": {
+        "text": "Most men do not understand such things as they are wont to meet with; nor by learning do they come to know them, though they think they do.",
+        "pages": [
+          "25"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "6",
+      "spurious": false,
+      "greek": {
+        "text": "ἀκοῦσαι οὐκ ἐπιστάμενοι οὐδ’ εἰπεῖν.",
+        "pages": [
+          "24"
+        ]
+      },
+      "sources_note": "Clem. Al. Strom. ii. 5, p. 442.",
+      "translation": {
+        "text": "They know not how to listen, nor how to speak.",
+        "pages": [
+          "25"
+        ]
+      },
+      "commentary": [
+        "Clement compares this with Eccles. vi. 35."
+      ]
+    },
+    {
+      "fairbanks_number": "7",
+      "spurious": false,
+      "greek": {
+        "text": "ἐὰν μὴ ἔλπηαι, ἀνέλπιστον οὐκ ἐξευρήσει, ἀνεξερεύνητον ἐὸν καὶ ἄπορον.",
+        "pages": [
+          "26"
+        ]
+      },
+      "sources_note": "Clem. Al. Strom. ii. 4, p. 437; Theod. Ther. i. p. 15, 51.",
+      "critical_notes": [
+        "ἔλπησθε Steph., ἔλπηαι Byw. Schus.: ἐξευρήσετε Steph., ἐξευρήσεις Schus. On punctuation v. Gomperz, Archiv f. d. G. d. Phil. i. 100."
+      ],
+      "translation": {
+        "text": "If you do not hope, you will not find that which is not hoped for; since it is difficult to discover and impossible to attain.",
+        "pages": [
+          "27"
+        ]
+      },
+      "commentary": [
+        "Clement compares this with Isaias vii. 9. With Gomperz’s punctuation: ‘Unless you expect the unexpected, you will not find truth; for, &c.’"
+      ]
+    },
+    {
+      "fairbanks_number": "8",
+      "spurious": false,
+      "greek": {
+        "text": "χρυσὸν οἱ διζήμενοι γῆν πολλὴν ὀρύσσουσι καὶ εὑρίσκουσι ὀλίγον.",
+        "pages": [
+          "26"
+        ]
+      },
+      "sources_note": "Clem. Al. Strom. iv. 2, p. 565; Theod. Ther. i. p. 15, 52.",
+      "translation": {
+        "text": "Seekers for gold dig much earth, and find little gold.",
+        "pages": [
+          "27"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "9",
+      "spurious": false,
+      "greek": {
+        "text": "ἀγχιβασίην.",
+        "pages": [
+          "26"
+        ]
+      },
+      "sources_note": "Suidas, under ἀμφισβατεῖν and ἀγχιβατεῖν.",
+      "translation": {
+        "text": "Controversy.",
+        "pages": [
+          "27"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "10",
+      "spurious": false,
+      "greek": {
+        "text": "φύσις κρύπτεσθαι φιλεῖ.",
+        "pages": [
+          "26"
+        ]
+      },
+      "sources_note": "Themist. Or. v. p. 69 (xii. p. 159). Cf. Philo, Qu. in gen. iv. 1 p. 237, de profug. 32, p. 573, de somn. i. 2, p. 621, de spec. legg. 8, p. 344; Julian, Or. vii. p. 216 C.",
+      "translation": {
+        "text": "Nature loves to hide.",
+        "pages": [
+          "27"
+        ]
+      },
+      "commentary": [
+        "‘So we worship the creator of nature, because the knowledge of him is difficult.’"
+      ]
+    },
+    {
+      "fairbanks_number": "11",
+      "spurious": false,
+      "greek": {
+        "text": "ὁ ἄναξ [οὗ τὸ μαντεῖόν ἐστι τὸ] ἐν Δελφοῖς οὔτε λέγει οὔτε κρύπτει, ἀλλὰ σημαίνει.",
+        "pages": [
+          "26"
+        ]
+      },
+      "sources_note": "Plut. de pyth. orac. 21, p. 404 E; Stob. Flor. v. 72, lxxxi. 17; Iambl. de myst. iii. 15. Cf. Lucian, vit. auct. 14.",
+      "critical_notes": [
+        "τὸ μαντεῖον appears only in Plutarch, and should probably be omitted."
+      ],
+      "translation": {
+        "text": "The Lord [whose is the oracle] at Delphi neither speaks nor conceals, but gives a sign.",
+        "pages": [
+          "27"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "12",
+      "spurious": false,
+      "greek": {
+        "text": "σίβυλλα δὲ μαινομένῳ στόματι ἀγέλαστα καὶ ἀκαλλώπιστα καὶ ἀμύριστα φθεγγομένη χιλίων ἐτέων ἐξικνέεται τῇ φωνῇ διὰ τὸν θεὸν.",
+        "pages": [
+          "26"
+        ]
+      },
+      "sources_note": "Plut. de pyth. or. 6, p. 397 A. Cf. Clem. Al. Strom. i. 15, p. 358; Iambl. de myst. iii. 8; Pseudo-Herakl. Epist. viii.",
+      "translation": {
+        "text": "And the Sibyl with raving mouth, uttering words solemn, unadorned, and unsweetened, reaches with her voice a thousand years because of the god in her.",
+        "pages": [
+          "27"
+        ]
+      },
+      "commentary": [
+        "Quoted by Plutarch to show that allurements of sense are out of place in the holy responses of the god. Both this fragment and the preceding seem originally to have referred to the nature of Herakleitos’s teaching; it is obscure, and yet divine."
+      ]
+    },
+    {
+      "fairbanks_number": "13",
+      "spurious": false,
+      "greek": {
+        "text": "ὅσων ὄψις ἀκοὴ μάθησις, ταῦτα ἐγὼ προτιμέω.",
+        "pages": [
+          "26"
+        ]
+      },
+      "sources_note": "Hipp. Ref. haer. ix. 9.",
+      "critical_notes": [
+        "MS. ὅσον, corr. Miller."
+      ],
+      "translation": {
+        "text": "What can be seen, heard, and learned, this I prize.",
+        "pages": [
+          "27"
+        ]
+      },
+      "commentary": [
+        "Hippolytos contrasts this with Fr. 47, and in this connection the translation of Schuster, ‘Am I to prize these (invisible) things above what can be seen, heard, learned?’ seems the more natural."
+      ]
+    },
+    {
+      "fairbanks_number": "14",
+      "spurious": false,
+      "greek": {
+        "text": "ἀπίστους ἀμφισβητουμένων παρεχόμενοι βεβαιωτάς.",
+        "pages": [
+          "26"
+        ]
+      },
+      "sources_note": "Polyb. iv. 40.",
+      "translation": {
+        "text": "(For this is characteristic of the present age, when, inasmuch as all lands and seas may be crossed by man, it would no longer be fitting to depend on the witness of poets and mythographers, as our ancestors generally did), ‘bringing forth untrustworthy witnesses to confirm disputed points,’ in the words of Herakleitos.",
+        "pages": [
+          "27"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "15",
+      "spurious": false,
+      "greek": {
+        "text": "ὀφθαλμοὶ τῶν ὤτων ἀκριβέστεροι μάρτυρες.",
+        "pages": [
+          "26"
+        ]
+      },
+      "sources_note": "Polyb. xii. 27; cf. Hdt. i.",
+      "translation": {
+        "text": "Eyes are more exact witnesses than ears.",
+        "pages": [
+          "27"
+        ]
+      },
+      "commentary": [
+        "Cf. Bernays, Rhein. Mus. ix. 261 sqq."
+      ]
+    },
+    {
+      "fairbanks_number": "16",
+      "spurious": false,
+      "greek": {
+        "text": "πολυμαθίη νόον ἔχειν οὐ διδάσκει· Ἡσίοδον γὰρ ἂν ἐδίδαξε καὶ Πυθαγόρην αὖτίς τε Ξενοφάνεα καὶ Ἑκαταῖον.",
+        "pages": [
+          "28"
+        ]
+      },
+      "sources_note": "Diog. Laer. ix. 1. First part: Aul. Gell. N. A. praef. 12; Clem. Al. Strom. i. 19, p. 373: Athen. xiii. p. 610 B: Julian, Or. vi. p. 187 D; Proklos in Tim. 31 F.",
+      "critical_notes": [
+        "πολυμαθῆ MSS. Clem. Athen."
+      ],
+      "translation": {
+        "text": "Much learning does not teach one to have understanding; else it would have taught Hesiod, and Pythagoras, and again Xenophanes, and Hekataios.",
+        "pages": [
+          "29"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "17",
+      "spurious": false,
+      "greek": {
+        "text": "Πυθαγόρης Μνησάρχου ἱστορίην ἤσκησε ἀνθρώπων μάλιστα πάντων· καὶ [ἐκλεξάμενος ταύτας τὰς συγγραφὰς] ἐποίησε ἑωυτοῦ σοφίην, πολυμαθίην, κακοτεχνίην.",
+        "pages": [
+          "28"
+        ]
+      },
+      "sources_note": "Diog. Laer. viii. 6. Cf. Clem. Al. Strom. i. 21, p. 396.",
+      "critical_notes": [
+        "Schleiermacher omits ἐκλεξάμενος τ. τ. συγγραφὰς: Vulg. ἐποιήσατο ἑαυτοῦ, the text is from Laurent. ed. Cobet: Casaubon καλοτεχνίην."
+      ],
+      "translation": {
+        "text": "Pythagoras, son of Mnesarchos, prosecuted investigations more than any other man, and [selecting these treatises] he made a wisdom of his own—much learning and bad art.",
+        "pages": [
+          "29"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "18",
+      "spurious": false,
+      "greek": {
+        "text": "ὁκόσων λόγους ἤκουσα οὐδεὶς ἀφικνέεται ἐς τοῦτο, ὥστε γινώσκειν ὅτι σοφόν ἐστι πάντων κεχωρισμένον.",
+        "pages": [
+          "28"
+        ]
+      },
+      "sources_note": "Stob. Flor. iii. 81.",
+      "translation": {
+        "text": "No one of all whose discourses I have heard has arrived at this result: the recognition that wisdom is apart from all other things.",
+        "pages": [
+          "29"
+        ]
+      },
+      "commentary": [
+        "V. Teichmüller, i. 109 ff. on the idea of katharsis in Herakleitos."
+      ]
+    },
+    {
+      "fairbanks_number": "19",
+      "spurious": false,
+      "greek": {
+        "text": "ἓν τὸ σοφόν, [ἐπίστασθαι γνώμην ᾗ κυβερνᾶται πάντα διὰ πάντων]. (65) λέγεσθαι οὐκ ἐθέλει καὶ ἐθέλει Ζηνὸς οὔνομα.",
+        "pages": [
+          "28"
+        ]
+      },
+      "transcription_flags": [
+        "Greek text contains a digit: probably another fragment's number, so the printed paragraph may combine fragments (see the notes). Check the scan and decide by hand."
+      ],
+      "sources_note": "Laer. Diog. ix. 1; Plut. de Is. 77, p. 382 C. Cf. Kleanthes, H. Z. 36; Pseudo-Linos, 13, Mul. Byw. 65; Clem. Al. Strom. v. 14, p. 718 (Euseb. P. E. xiii. 13, p. 681); Cf. Bernays, Rhein. Mus. ix. 256. The fragments are combined by Gomperz, l. c.",
+      "critical_notes": [
+        "ἥτε οἱ ἐγκυβερνήσει Diog. Laer., τοῦ φρονοῦντος ᾧ κυβερνᾶται τὸ σύμπαν, Plut., γνώμης ᾗ ... πάντα κυβερνᾷς. Kleanth."
+      ],
+      "translation": {
+        "text": "Wisdom is one thing: [to understand the intelligence by which all things are steered through all things]; it is willing and it is unwilling to be called by the name Zeus.",
+        "pages": [
+          "29"
+        ]
+      },
+      "commentary": [
+        "The first two clauses follow Fr. 16 in Diog. Laer.; the idea in parenthesis often appears in Stoic writers."
+      ]
+    },
+    {
+      "fairbanks_number": "20",
+      "spurious": false,
+      "greek": {
+        "text": "κόσμον <τόνδε> τὸν αὐτὸν ἁπάντων οὔτε τις θεῶν οὔτε ἀνθρώπων ἐποίησε, ἀλλ’ ἦν αἰεὶ καὶ ἔστι καὶ ἔσται πῦρ ἀείζωον, ἁπτόμενον μέτρα καὶ ἀποσβεννύμενον μέτρα.",
+        "pages": [
+          "28"
+        ]
+      },
+      "sources_note": "Clem. Al. Strom. v. 14, p. 711 (Euseb. P. E. xiii. 13, p. 676). First clause: Plut. de anim. procr. 5, p. 1014 A. Last clause: Sim. in Arist. de coelo, p. 132, Kars.; Olympiod. in Plat. Phaed. p. 201, Finc. Bywater traces the thought through writers of Stoical school.",
+      "critical_notes": [
+        "μέτρῳ Euseb. ed. Steph. p. 132."
+      ],
+      "translation": {
+        "text": "This order, the same for all things, no one of gods or men has made, but it always was, and is, and ever shall be, an ever-living fire, kindling according to fixed measure, and extinguished according to fixed measure.",
+        "pages": [
+          "29"
+        ]
+      },
+      "commentary": [
+        "Zeller, i. 645 n. 1, discusses the various interpretations, and prefers to translate the first phrase ‘This world, the same for all,’ i.e. including gods and men."
+      ]
+    },
+    {
+      "fairbanks_number": "21",
+      "spurious": false,
+      "greek": {
+        "text": "πυρὸς τροπαὶ πρῶτον θάλασσα· θαλάσσης δὲ τὸ μὲν ἥμισυ γῆ, τὸ δὲ ἥμισυ πρηστήρ.",
+        "pages": [
+          "30"
+        ]
+      },
+      "sources_note": "Clem. Al. Strom. v. 14, p. 712 (Euseb. P. E. xiii. 13, p. 676). Cf. Hipp. Ref. haer. vi. 17.",
+      "critical_notes": [
+        "πῦρ τροπὰς Eus. D, πυρὸς τροπὰς Eus. F G, ed. Steph.: θάλασσα Eus. F.; elsewhere θαλάσσης."
+      ],
+      "translation": {
+        "text": "The transformations of fire are, first of all, sea; and of the sea one half is earth, and the other half is lightning flash.",
+        "pages": [
+          "31"
+        ]
+      },
+      "commentary": [
+        "Zeller, i. 647 n. 1, regards πρηστήρ as identical with κεραυνός of Fr. 28. Burnett, Early Greek Philosophy, p. 153 n. 53, suggests fiery stormcloud, Seneca’s igneus turbo."
+      ]
+    },
+    {
+      "fairbanks_number": "22",
+      "spurious": false,
+      "greek": {
+        "text": "πυρὸς ἀνταμείβεται πάντα καὶ πῦρ ἁπάντων, ὥσπερ χρυσοῦ χρήματα καὶ χρημάτων χρυσός.",
+        "pages": [
+          "30"
+        ]
+      },
+      "sources_note": "Plut. de EI 8, p. 388 E; cf. Philo, de incor. mun. 21, p. 508; Diog. Laer. ix. 8; Herakl. alleg. Hom. 43; Euseb. P. E. xiv. 3, p. 720 &c. Probably only the word ἀμείβομαι comes from Herakleitos; cf. the two forms of Fr. 31 in Plutarch.",
+      "translation": {
+        "text": "All things are exchanged for fire, and fire for all things; as wares are exchanged for gold, and gold for wares.",
+        "pages": [
+          "31"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "23",
+      "spurious": false,
+      "greek": {
+        "text": "θάλασσα διαχέεται καὶ μετρέεται ἐς τὸν αὐτὸν λόγον ὁκοῖος πρόσθεν ἦν ἢ γενέσθαι †γῆ†.",
+        "pages": [
+          "30"
+        ]
+      },
+      "sources_note": "Clem. Al. Strom. v. 14, p. 712 (Euseb. P. E. xiii. 13, p. 676).",
+      "critical_notes": [
+        "Euseb. omits γῆ, Schuster reads γῆν: πρόσθεν Eus., πρῶτον Clem."
+      ],
+      "translation": {
+        "text": "(The earth) is poured out as sea, and measures the same amount as existed before it became earth.",
+        "pages": [
+          "31"
+        ]
+      },
+      "commentary": [
+        "V. Lassalle, ii. 63; Heinze, Logos, p. 25; Schuster, p. 129; Zeller, i. 690 n. 1."
+      ]
+    },
+    {
+      "fairbanks_number": "24",
+      "spurious": false,
+      "greek": {
+        "text": "χρησμοσύνη ... κόρος.",
+        "pages": [
+          "30"
+        ]
+      },
+      "sources_note": "Philo, Leg. all. iii. 3, p. 88, de vict. 6, p. 242; Hipp. Ref. haer. ix. 10. Cf. Plut. de EI 9, p. 389 C.",
+      "translation": {
+        "text": "Want and satiety.",
+        "pages": [
+          "31"
+        ]
+      },
+      "commentary": [
+        "Context: Fire is intelligent and the governing cause of all things. Herakleitos calls it want and satiety. In his opinion want is the process of arrangement, and satiety the process of conflagration."
+      ]
+    },
+    {
+      "fairbanks_number": "25",
+      "spurious": false,
+      "greek": {
+        "text": "ζῇ πῦρ τὸν γῆς θάνατον, καὶ ἀὴρ ζῇ τὸν πυρὸς θάνατον· ὕδωρ ζῇ τὸν ἀέρος θάνατον, γῆ τὸν ὕδατος.",
+        "pages": [
+          "30"
+        ]
+      },
+      "sources_note": "Maxim. Tyr. xli. 4, p. 489. Cf. M. Antoninus, iv. 46. Plut. de EI 18, p. 392 C (Eus. P. E. xi. 11, p. 528) and de prim. frig. 10, p. 949 A, gives simply πυρὸς θάνατος ἀέρος γένεσις.",
+      "translation": {
+        "text": "Fire lives in the death of earth, and air lives in the death of fire; water lives in the death of air, and earth in that of water.",
+        "pages": [
+          "31"
+        ]
+      },
+      "commentary": [
+        "Not accepted by Zeller, i. 676, who regards it as a Stoic version of Fr. 68."
+      ]
+    },
+    {
+      "fairbanks_number": "26",
+      "spurious": false,
+      "greek": {
+        "text": "πάντα τὸ πῦρ ἐπελθὸν κρινέει καὶ καταλήψεται.",
+        "pages": [
+          "30"
+        ]
+      },
+      "sources_note": "Hipp. Ref. haer. ix. 10.",
+      "translation": {
+        "text": "Fire coming upon all things will test them, and lay hold of them.",
+        "pages": [
+          "31"
+        ]
+      },
+      "commentary": [
+        "Burnett suggests that the reference to a judgment (κρινέει) was inserted by Hippolytos to obtain the Christian idea of a judgment."
+      ]
+    },
+    {
+      "fairbanks_number": "27",
+      "spurious": false,
+      "greek": {
+        "text": "τὸ μὴ δῦνόν ποτε πῶς ἄν τις λάθοι;",
+        "pages": [
+          "30"
+        ]
+      },
+      "sources_note": "Clem. Al. Paedag. ii. 10, p. 229. τις, τινα Schleierm., τι Gataker.",
+      "translation": {
+        "text": "How could one escape the notice of that which never sets?",
+        "pages": [
+          "31"
+        ]
+      },
+      "commentary": [
+        "Cf. Schuster, p. 184; Zeller, i. 649 n. 2; Teichmüller, i. 184."
+      ]
+    },
+    {
+      "fairbanks_number": "28",
+      "spurious": false,
+      "greek": {
+        "text": "τὰ δὲ πάντα οἰακίζει κεραυνός.",
+        "pages": [
+          "30"
+        ]
+      },
+      "sources_note": "Hipp. Ref. haer. ix. 10. Cf. Klean. H. Z. 10. Philodem. de piet. p. 70, Gomp.",
+      "translation": {
+        "text": "The thunderbolt directs the course of all things.",
+        "pages": [
+          "31"
+        ]
+      },
+      "commentary": [
+        "Cf. Fr. 19."
+      ]
+    },
+    {
+      "fairbanks_number": "29",
+      "spurious": false,
+      "greek": {
+        "text": "ἥλιος οὐχ ὑπερβήσεται μέτρα· εἰ δὲ μή, Ἐρινύες μιν δίκης ἐπίκουροι ἐξευρήσουσι.",
+        "pages": [
+          "32"
+        ]
+      },
+      "sources_note": "Plut. de exil. 11, p. 604 A; de Iside 48, p. 370 D. Cf. Hipp. Ref. haer. vi. 26; Iambl. Prot. 21, p. 132.",
+      "critical_notes": [
+        "Pseudo-Herakl. Ep. ix. reads πολλαὶ δίκης Ἐρινύες, ἁμαρτημάτων φύλακες: Plut. 370 D reads λανθάνειν φησὶ τῇ πάντων γενέσει καταρώμενον, ἐκ μάχης καὶ ἀντιπαθείας τὴν γένεσιν ἐχόντων; ἥλιον δὲ μὴ ὑπερβήσεσθαι τοὺς προσήκοντος ὅρους· εἰ δὲ μή, γλώττας [κλῶθας, Hubman] μιν δίκης ἐπικούρους ἐξευρήσειν."
+      ],
+      "translation": {
+        "text": "The sun will not overstep his bounds; if he does, the Erinnyes, allies of justice, will find him out.",
+        "pages": [
+          "33"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "30",
+      "spurious": false,
+      "greek": {
+        "text": "ἠοῦς καὶ ἑσπέρης τέρματα ἡ ἄρκτος, καὶ ἀντίοι τῆς ἄρκτου οὖρος αἰθρίου Διός.",
+        "pages": [
+          "32"
+        ]
+      },
+      "sources_note": "Strabo, i. 6, p. 3. Vulg. adds γὰρ after ἠοῦς.",
+      "translation": {
+        "text": "The limit of the evening and the morning is the Bear; and opposite the Bear is the boundary of bright Zeus.",
+        "pages": [
+          "33"
+        ]
+      },
+      "commentary": [
+        "Strabo regards this as a Homeric expression for the fact that the northern circle is the boundary of rising and setting. Zeus aithrios means the clear heavens."
+      ]
+    },
+    {
+      "fairbanks_number": "31",
+      "spurious": false,
+      "greek": {
+        "text": "εἰ μὴ ἥλιος ἦν, εὐφρόνη ἂν ἦν.",
+        "pages": [
+          "32"
+        ]
+      },
+      "sources_note": "Plut. Ag. et ign. 7, p. 957 A. Cf. Plut. de fort. 3, p. 98; Clem. Al. Prot. 11, p. 87; Somn. Scip. 1, 20.",
+      "translation": {
+        "text": "If there were no sun, it would be night.",
+        "pages": [
+          "33"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "32",
+      "spurious": false,
+      "greek": {
+        "text": "νέος ἐφ’ ἡμέρῃ ἥλιος.",
+        "pages": [
+          "32"
+        ]
+      },
+      "sources_note": "Arist. Met. ii. 2, p. 355 a 9; Alexander Aph. in Met. l. l. 93 a; Olymp. in Met. l. l.; Prokl. in Tim. p. 334 B. Cf. Plotin. Enn. ii. 1, p. 97; Plato, Polit. vi. p. 498 B (and Schol.); Olymp. in Plat. Phaed. p. 201 Finc.",
+      "translation": {
+        "text": "The sun is new every day.",
+        "pages": [
+          "33"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "33",
+      "sources_note": "Diog. Laer. i. 23 yields no fragment.",
+      "translation": {
+        "text": "(Herakleitos and Demokritos bear witness that Thales was an astronomer, and predicted eclipses, etc.)",
+        "pages": [
+          "33"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "34",
+      "footnotes": [
+        "I keep Bywater’s numbers, though I omit some of his fragments. Such omissions are referred to in the critical notes."
+      ],
+      "spurious": false,
+      "greek": {
+        "text": "ὧραι πάντα φέρουσι.",
+        "pages": [
+          "32"
+        ]
+      },
+      "transcription_flags": [
+        "Note number printed with a comma ('34,') in the transcription; check the scan."
+      ],
+      "sources_note": "Plut. Quaes. Plat. viii. 4, p. 1007 E. Cf. Plut. de def. orac. 12, p. 416 A; M. Antonin. ix. 3.",
+      "translation": {
+        "text": "The seasons bring all things.",
+        "pages": [
+          "33"
+        ]
+      },
+      "commentary": [
+        "‘Time is not motion of a simple sort, but, so to speak, motion in an order which has measure and limits and periods. The sun, guardian of these, ... appoints and announces the seasons, which, according to Herakleitos, bring all things.’"
+      ]
+    },
+    {
+      "fairbanks_number": "35",
+      "spurious": false,
+      "greek": {
+        "text": "διδάσκαλος δὲ πλείστων Ἡσίοδος· τοῦτον ἐπίστανται πλεῖστα εἰδέναι, ὅστις ἡμέρην καὶ εὐφρόνην οὐκ ἐγίνωσκε· ἔστι γὰρ ἕν.",
+        "pages": [
+          "32"
+        ]
+      },
+      "sources_note": "Hipp. Ref. haer. ix. 10. MSS. εὐφροσύνην, corr. Miller.",
+      "translation": {
+        "text": "Hesiod is the teacher of most men; they suppose that his knowledge was very extensive, when in fact he did not know night and day, for they are one.",
+        "pages": [
+          "33"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "36",
+      "spurious": false,
+      "greek": {
+        "text": "ὁ θεὸς ἡμέρη εὐφρόνη, χειμὼν θέρος, πόλεμος εἰρήνη, κόρος λιμός· ἀλλοιοῦται δὲ ὅκωσπερ ὁκόταν συμμιγῇ <θύωμα> θυώμασι· ὀνομάζεται καθ’ ἡδονὴν ἑκάστου.",
+        "pages": [
+          "32"
+        ]
+      },
+      "sources_note": "Hipp. Ref. haer. ix. 10 (cf. v. 21).",
+      "critical_notes": [
+        "After λιμός Bergk inserts from Hippolytos τἀναντία ἅπαντα ὡυτὸς νόος. Bergk adds οἶνος after ὅκωσπερ, Schuster after θυώμασι; Bernays suggests θύωμα after συμμιγῇ, Zeller ἀὴρ, Diels πῦρ. MSS. read συμμιγῆ."
+      ],
+      "translation": {
+        "text": "God is day and night, winter and summer, war and peace, satiety and hunger; but he assumes different forms, just as when incense is mingled with incense; every one gives him the name he pleases.",
+        "pages": [
+          "33"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "37",
+      "spurious": false,
+      "greek": {
+        "text": "εἰ πάντα τὰ ὄντα καπνὸς γένοιτο, ῥῖνες ἂν διαγνοῖεν.",
+        "pages": [
+          "34"
+        ]
+      },
+      "sources_note": "Arist. de sensu 5, p. 443 a 21.",
+      "translation": {
+        "text": "If all things should become smoke, then perception would be by the nostrils.",
+        "pages": [
+          "35"
+        ]
+      },
+      "commentary": [
+        "Arist. ‘Some think that odour is a smoky exhalation, ... and that every one is brought in contact with this in smelling. So Herakleitos says that if all things,’ etc. The reference is originally to the conflagration of the universe [ἐκπύρωσις]."
+      ]
+    },
+    {
+      "fairbanks_number": "38",
+      "spurious": false,
+      "greek": {
+        "text": "†αἱ ψυχαὶ ὀσμῶνται καθ’ Ἅιδην.†",
+        "pages": [
+          "34"
+        ]
+      },
+      "sources_note": "Plut. de fac. in orbe lun. 28, p. 943 E. Patin, Einheitslehre, p. 23, points out that this so-called fragment is probably due to a misunderstanding of the passage in Aristotle (Fr. 37).",
+      "translation": {
+        "text": "Souls smell in Hades.",
+        "pages": [
+          "35"
+        ]
+      },
+      "commentary": [
+        "Plutarch adds the reason: Because they retain a perception of what is fiery."
+      ]
+    },
+    {
+      "fairbanks_number": "39",
+      "spurious": false,
+      "greek": {
+        "text": "τὰ ψυχρὰ θέρεται, θερμὸν ψύχεται, ὑγρὸν αὐαίνεται, καρφαλέον νοτίζεται.",
+        "pages": [
+          "34"
+        ]
+      },
+      "sources_note": "Schol. Tzetz. ad Exeg. in Iliad. p. 126, Hermann. Cf. Hippokrates, περὶ διαίτης 1, 21; Pseudo-Herakl. Epist. v.",
+      "translation": {
+        "text": "Cool things become warm, the warm grows cool; the wet dries, the parched becomes wet.",
+        "pages": [
+          "35"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "40",
+      "spurious": false,
+      "greek": {
+        "text": "σκίδνησι καὶ συνάγει, πρόσεισι καὶ ἄπεισι.",
+        "pages": [
+          "34"
+        ]
+      },
+      "sources_note": "Plut. de EI 18, p. 392 B. V. Pseudo-Herakl. Epist. vi.",
+      "translation": {
+        "text": "It scatters and brings together; it approaches and departs.",
+        "pages": [
+          "35"
+        ]
+      },
+      "commentary": [
+        "This follows the next fragment, as illustrating change."
+      ]
+    },
+    {
+      "fairbanks_number": "41",
+      "sources_note": "Plut. Quaes. nat. 2, p. 912 A. First half: Plato, Krat. 402 A; Arist. Metaph. xiv. 5, p. 1010 a 13; Plut. de sera num. vind. 15, p. 559 C; de EI 18, p. 392 A; Simplic. in Arist. Phys. 17 p. 77, 32; Ibid. f. 308 v.",
+      "critical_notes": [
+        "Plato and Simpl. read ἐς τὸν αὐτὸν ποταμόν. Byw. inserts καὶ ἕτερα; cf. his fr. 42 infra."
+      ]
+    },
+    {
+      "fairbanks_number": "41-42",
+      "spurious": false,
+      "greek": {
+        "text": "ποταμοῖσι δὶς τοῖσι αὐτοῖσι οὐκ ἂν ἐμβαίης· ἕτερα γὰρ (καὶ ἕτερα) ἐπιρρέει ὕδατα.",
+        "pages": [
+          "34"
+        ]
+      },
+      "translation": {
+        "text": "You could not step twice in the same rivers; for other and yet other waters are ever flowing on.",
+        "pages": [
+          "35"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "42",
+      "sources_note": "Arius Didymus in Euseb. P. E. xv. 20, p. 821. [Cf. Sext. Emp. Pyrrh. hyp. iii. 115.] ποταμοῖσι τοῖσι αὐτοῖσι ἐμβαίνουσιν ἕτερα καὶ ἕτερα ὕδατα ἐπιρρεῖ."
+    },
+    {
+      "fairbanks_number": "43",
+      "spurious": false,
+      "greek": {
+        "text": "μέμφεται τῷ Ὁμήρῳ Ἡράκλειτος εἰπόντι· ὡς ἔρις ἔκ τε θεῶν ἔκ τ’ ἀνθρώπων ἀπόλοιτο· οἰχήσεσθαι γάρ φησι πάντα.",
+        "pages": [
+          "34"
+        ]
+      },
+      "sources_note": "Simpl. in Arist. Cat. p. 104 Δ ed. Basil. (Scholl. in Arist. 88 b 28); Schol. Ven. ad Il. xviii. 107, and Eustath. p. 1133, 56. Cf. Arist. Eth. Eud. vii. 1, p. 1235 a 26; Plutarch de Isid. 48, 370 D; Numen. in Chalcid. on Tim. 295.",
+      "translation": {
+        "text": "Herakleitos blamed Homer for saying: Would that strife might perish from among gods and men! For then, said he, all things would pass away.",
+        "pages": [
+          "35"
+        ]
+      },
+      "commentary": [
+        "Aristotle assigns a different reason: For there could be no harmony without sharps and flats, nor living beings without male and female, which are contraries."
+      ]
+    },
+    {
+      "fairbanks_number": "44",
+      "spurious": false,
+      "greek": {
+        "text": "πόλεμος πάντων μὲν πατήρ ἐστι πάντων δὲ βασιλεύς, καὶ τοὺς μὲν θεοὺς ἔδειξε τοὺς δὲ ἀνθρώπους, τοὺς μὲν δούλους ἐποίησε τοὺς δὲ ἐλευθέρους.",
+        "pages": [
+          "34"
+        ]
+      },
+      "sources_note": "Hipp. Ref. haer. ix. 9. First part: Plut. de Iside 48, p. 370 D; Prok on Tim. 54 A (cf. 24. B); Lucian, quomodo hist. consc. 2; Icar. 8.",
+      "translation": {
+        "text": "War is father of all and king of all; and some he made gods and some men, some slaves and some free.",
+        "pages": [
+          "35"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "45",
+      "spurious": false,
+      "greek": {
+        "text": "οὐ ξυνίασι ὅκως διαφερόμενον ἑωυτῷ ὁμολογέει· παλίντροπος ἁρμονίη ὅκωσπερ τόξου καὶ λύρης.",
+        "pages": [
+          "36"
+        ]
+      },
+      "sources_note": "Hipp. Ref. haer. ix. 9. Cf. Plato, Symp. 187 A, Soph. 242 D; Plut. de anim. procr. 27, p. 1026 B.",
+      "critical_notes": [
+        "MSS. ὁμολογέειν, corr. Miller. Cf. (Bywater 56) Plut. de tranq. 15, 473; de Is. 45, 369; Porphyr. de ant. nym. 29; Simpl. Phys. 11 r 50, 11. These writers give παλίντονος; παλίντροπος is probably from Parmenides v. 59; Plutarch inserts κόσμου."
+      ],
+      "translation": {
+        "text": "Men do not understand how that which draws apart agrees with itself; harmony lies in the bending back, as for instance of the bow and of the lyre.",
+        "pages": [
+          "37"
+        ]
+      },
+      "commentary": [
+        "V. Bernays, Rhein. Mus. vii. p. 94. Reading παλίντονος from fragment 56, we obtain the meaning ‘opposite tension’ more distinctly."
+      ]
+    },
+    {
+      "fairbanks_number": "46",
+      "spurious": false,
+      "greek": {
+        "text": "τὸ ἀντίξουν συμφέρον. ἐκ τῶν διαφερόντων καλλίστην ἁρμονίαν. πάντα κατ’ ἔριν γίνεσθαι.",
+        "pages": [
+          "36"
+        ]
+      },
+      "sources_note": "Arist. Eth. Nic. viii. 2, p. 1155 b 14. Cf. Theophr. Metaph. 15; Arist. Eth. Eud. vii. 1; 1235 a 13. These are rather summary phrases than quotations.",
+      "translation": {
+        "text": "Opposition unites. From what draws apart results the most beautiful harmony. All things take place by strife.",
+        "pages": [
+          "37"
+        ]
+      },
+      "commentary": [
+        "Quoted by Aristotle as an illustration of the search for a deeper principle, more in accordance with nature."
+      ]
+    },
+    {
+      "fairbanks_number": "47",
+      "spurious": false,
+      "greek": {
+        "text": "ἁρμονίη ἀφανὴς φανερῆς κρείσσων.",
+        "pages": [
+          "36"
+        ]
+      },
+      "sources_note": "Plut. de anim. procr. 27, p. 1026 C; Hipp. Ref. haer. ix. 9-10.",
+      "translation": {
+        "text": "Hidden harmony is better than manifest.",
+        "pages": [
+          "37"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "48",
+      "spurious": false,
+      "greek": {
+        "text": "μὴ εἰκῆ περὶ τῶν μεγίστων συμβαλώμεθα.",
+        "pages": [
+          "36"
+        ]
+      },
+      "sources_note": "Diog. Laer. ix. 73.",
+      "translation": {
+        "text": "Let us not make rash conjectures about the greatest things.",
+        "pages": [
+          "37"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "49",
+      "spurious": false,
+      "greek": {
+        "text": "χρὴ εὖ μάλα πολλῶν ἵστορας φιλοσόφους ἄνδρας εἶναι.",
+        "pages": [
+          "36"
+        ]
+      },
+      "sources_note": "Clem. Al. Strom. v. 14, p. 733.",
+      "translation": {
+        "text": "Men who desire wisdom must be learners of very many things.",
+        "pages": [
+          "37"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "50",
+      "spurious": false,
+      "greek": {
+        "text": "γναφέων ὁδὸς εὐθεῖα καὶ σκολιὴ μία ἐστὶ καὶ ἡ αὐτή.",
+        "pages": [
+          "36"
+        ]
+      },
+      "sources_note": "Hipp. Ref. haer. ix. 10. MSS. γραφέων, corr. Duncker. The MSS. reading may be a participle introducing the quotation, and wrongly included in the excerpt, as Tannery suggests (Science hellèn. pp. 198 ff.).",
+      "translation": {
+        "text": "For woolcarders the straight and the crooked path is one and the same.",
+        "pages": [
+          "37"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "51",
+      "spurious": false,
+      "greek": {
+        "text": "ὄνοι σύρματ’ ἂν ἕλοιντο μᾶλλον ἢ χρυσόν.",
+        "pages": [
+          "36"
+        ]
+      },
+      "sources_note": "Arist. Eth. Nic. x. 5, p. 1176 a 6. Cf. Albertus M. de veget. vi. 401 (p. 545 Mey.) R. P. 40 B: ‘Boves ... felices ... cum inveniant orobum ad comendum.’ Bywater, Journal Philol. 1880, p. 230.",
+      "translation": {
+        "text": "Asses would rather have refuse than gold.",
+        "pages": [
+          "37"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "52",
+      "spurious": false,
+      "greek": {
+        "text": "θάλασσα ὕδωρ καθαρώτατον καὶ μιαρώτατον, ἰχθύσι μὲν πότιμον καὶ σωτήριον, ἀνθρώποις δὲ ἄτοπον καὶ ὀλέθριον.",
+        "pages": [
+          "36"
+        ]
+      },
+      "sources_note": "Hipp. Ref. haer. ix. 10. Cf. Sext. Emp. Pyrrh. hyp. i. 55.",
+      "translation": {
+        "text": "The sea is the purest and the foulest water; it is drinkable and healthful for fishes; but for men it is unfit to drink and hurtful.",
+        "pages": [
+          "37"
+        ]
+      },
+      "commentary": [
+        "Quoted by Hippolytos as an example of Herakleitos’ identification of opposites."
+      ]
+    },
+    {
+      "fairbanks_number": "53",
+      "spurious": false,
+      "greek": {
+        "text": "Sues coeno, cohortales aves pulvere (vel cinere) lavari. 54. βορβόρῳ χαίρειν.",
+        "pages": [
+          "36"
+        ]
+      },
+      "transcription_flags": [
+        "Greek text contains a digit: probably another fragment's number, so the printed paragraph may combine fragments (see the notes). Check the scan and decide by hand."
+      ],
+      "sources_note": "Columella, de R. R. viii. 4. Cf. Galen, Protrept. 13, p. 5 ed. Bas."
+    },
+    {
+      "fairbanks_number": "53-54",
+      "translation": {
+        "text": "Swine like to wash in the mire; barnyard fowls in the dust.",
+        "pages": [
+          "37"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "54",
+      "sources_note": "Athen. v. 178 F. Cf. Clem. Al. Protrept. 10, p. 75; Sext. Emp. Pyrrh. hyp. i. 55; Plotin. Enn. i. 6, p. 55."
+    },
+    {
+      "fairbanks_number": "55",
+      "spurious": false,
+      "greek": {
+        "text": "πᾶν ἑρπετὸν πληγῇ νέμεται.",
+        "pages": [
+          "38"
+        ]
+      },
+      "sources_note": "Arist. de mundo 6, p. 401 a 8 (Apuleius, de mundo 36; Stob. Ecl. i. 2, p. 86). From Cod. Flor. of Apuleius Goldbacher obtains the following (Zeit. f. d. Oester. Gymn. 1876, p. 496): Ζεὺς ἅπαντα εὐεργετεῖ ὁμῶς ὡς ἄν τινα μέρη σώματος αὑτοῦ.",
+      "translation": {
+        "text": "Every beast is tended by blows.",
+        "pages": [
+          "39"
+        ]
+      },
+      "commentary": [
+        "Cf. Zeller, i. p. 724: ‘Every creature feeds on earth.’"
+      ]
+    },
+    {
+      "fairbanks_number": "56",
+      "same_as": "45",
+      "sources_note": "V. 45."
+    },
+    {
+      "fairbanks_number": "57",
+      "spurious": false,
+      "greek": {
+        "text": "ἀγαθὸν καὶ κακὸν ταὐτόν.",
+        "pages": [
+          "38"
+        ]
+      },
+      "sources_note": "Arist. Top. viii. 5, p. 159 b 30; Phys. i. 2, p. 185 b 20; Hipp. Ref. haer. ix. 10; Simpl. in Phys. 11 v. 50, 11; 18 v. 82, 23.",
+      "translation": {
+        "text": "Good and bad are the same.",
+        "pages": [
+          "39"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "58",
+      "spurious": false,
+      "greek": {
+        "text": "οἱ ἰατροὶ τέμνοντες καίοντες πάντη βασανίζοντες κακῶς τοὺς ἀρρωστοῦντας ἐπαιτιῶνται μηδέν’ ἄξιον μισθὸν λαμβάνειν παρὰ τῶν ἀρρωστούντων.",
+        "pages": [
+          "38"
+        ]
+      },
+      "sources_note": "Hipp. Ref. haer. ix. 10. Cf. Xen. Mem. i. 2, 54; Plato, Gorg. 521 E, Polit. 293 B; Simpl. in Epict. 13, p. 83 D, and 27 p. 178 A.",
+      "critical_notes": [
+        "Vulg. μηδὲν, Sauppe μηδένα: vulg. μισθῶν, Wordsworth μισθὸν. Bywater objects to βασανίζοντες and omits the phrases τοὺς ἀρρωστοῦντας and παρὰ τῶν ἀρρωστούντων."
+      ],
+      "translation": {
+        "text": "(Good and bad are one; at any rate, as Herakleitos says) physicians, who cut and burn and in every way torment the sick, complain that they do not receive any adequate recompense from them.",
+        "pages": [
+          "39"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "59",
+      "spurious": false,
+      "greek": {
+        "text": "συνάψειας οὖλα καὶ οὐχὶ οὖλα, συμφερόμενον διαφερόμενον, συνᾷδον διᾷδον· ἐκ πάντων ἓν καὶ ἐξ ἑνὸς πάντα.",
+        "pages": [
+          "38"
+        ]
+      },
+      "sources_note": "Arist. de mundo 5, p. 396 b 12 (Apuleius, de mundo 20; Stob. Ecl. i. 34, p. 690).",
+      "critical_notes": [
+        "Stob. VA συλλάψει εἰς, Arist. Q συνάψας, OR συνάψιες: Arist. P, Stob. and Apul. ὅλα: Zeller omits καὶ."
+      ],
+      "translation": {
+        "text": "Thou shouldst unite things whole and things not whole, that which tends to unite and that which tends to separate, the harmonious and the discordant; from all things arises the one, and from the one all things.",
+        "pages": [
+          "39"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "60",
+      "spurious": false,
+      "greek": {
+        "text": "δίκης οὔνομα οὐκ ἂν ᾔδεσαν, εἰ ταῦτα μὴ ἦν.",
+        "pages": [
+          "38"
+        ]
+      },
+      "sources_note": "Clem. Al. Strom. iv. 3, p. 568. Cf. Pseudo-Herakl. Epist. vii.",
+      "translation": {
+        "text": "They would not have known the name of justice, were it not for these things.",
+        "pages": [
+          "39"
+        ]
+      },
+      "commentary": [
+        "According to the context in Clement ‘these things’ refers to injustice."
+      ]
+    },
+    {
+      "fairbanks_number": "61",
+      "spurious": false,
+      "greek": {
+        "text": "†τῷ μὲν θεῷ καλὰ πάντα καὶ ἀγαθὰ καὶ δίκαια, ἄνθρωποι δὲ ἃ μὲν ἄδικα ὑπειλήφασιν, ἃ δὲ δίκαια.†",
+        "pages": [
+          "38"
+        ]
+      },
+      "sources_note": "Schol. B in Il. iv. 4, p. 120 Bk. Cf. Hippokr. de diaeta i. 11 RP. 37 C; Bernays, Herakl. 22. Probably a Stoic deduction from Herakleitos, and therefore to be omitted here.",
+      "translation": {
+        "text": "(God, ordering things as they ought to be, perfects all things in the harmony of the whole, as Herakleitos says that) for god all things are fair and good and just, but men suppose that some are unjust and others just.",
+        "pages": [
+          "39"
+        ]
+      },
+      "commentary": [
+        "Cf. Hippocr. de Diaeta (Bernays, Herakl. 22; RP 37 c) Accordingly the arrangements (laws) which men have made are never constant, either when they are right, or when they are not right; but the arrangements the gods have made are always right, both those which are right and those which are not right; so great is the difference between them."
+      ]
+    },
+    {
+      "fairbanks_number": "62",
+      "spurious": false,
+      "greek": {
+        "text": "εἰδέναι χρὴ τὸν πόλεμον ἐόντα ξυνόν, καὶ δίκην ἔριν· καὶ γινόμενα πάντα κατ’ ἔριν καὶ †χρεώμενα†.",
+        "pages": [
+          "38"
+        ]
+      },
+      "sources_note": "Orig. cont. Cels. vi. 42, p. 312. Cf. Plut. de soll. anim. 7, p. 964; Laer. Diog. ix. 8.",
+      "critical_notes": [
+        "Vulg. εἰ δὲ, Schleierm. εἰδέναι: vulg. ἐρεῖν, Schl. ἔριν."
+      ],
+      "translation": {
+        "text": "Men should know that war is general and that justice is strife; all things arise and [pass away] through strife.",
+        "pages": [
+          "39"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "63",
+      "spurious": false,
+      "greek": {
+        "text": "ἔστι γὰρ εἱμαρμένα πάντως....",
+        "pages": [
+          "38"
+        ]
+      },
+      "sources_note": "Stob. Ecl. i. 6, p. 178. Vulg. εἱμαρμένη, A εἱμαρμένα.",
+      "translation": {
+        "text": "For they are absolutely destined....",
+        "pages": [
+          "39"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "64",
+      "spurious": false,
+      "greek": {
+        "text": "θάνατός ἐστι ὁκόσα ἐγερθέντες ὁρεόμεν, ὁκόσα δὲ εὕδοντες ὕπνος.",
+        "pages": [
+          "40"
+        ]
+      },
+      "sources_note": "Clem. Al. Strom. iii. 3, p. 520. Cf. Strom. v. 14, p. 712; Philo, de Joseph. 22, p. 59.",
+      "translation": {
+        "text": "All the things we see when awake are death, and all the things we see when asleep are sleep.",
+        "pages": [
+          "41"
+        ]
+      },
+      "commentary": [
+        "For various interpretations, v. Teichmüller, i. 97 sq.; Zeller, i. 715; Patin, Einheitslehre, 19."
+      ]
+    },
+    {
+      "fairbanks_number": "65",
+      "same_as": "19"
+    },
+    {
+      "fairbanks_number": "66",
+      "spurious": false,
+      "greek": {
+        "text": "τοῦ βιοῦ οὔνομα βίος, ἔργον δὲ θάνατος.",
+        "pages": [
+          "40"
+        ]
+      },
+      "sources_note": "Schol. in Il. i. 49; Cramer, A. P. iii. p. 122; Etym. Mag. under βίος; Tzetz. Ex. in Il. p. 101; Eust. in Il. i. 49, p. 41. Cf. Hippokr. de diaeta 21 οὔνομα τρόφη, ἔργον δὲ οὐχί.",
+      "translation": {
+        "text": "The name of the bow is life, but its work is death.",
+        "pages": [
+          "41"
+        ]
+      },
+      "commentary": [
+        "A similar play on words is found in Fr. 101."
+      ]
+    },
+    {
+      "fairbanks_number": "67",
+      "spurious": false,
+      "greek": {
+        "text": "θεοὶ θνητοί, ἄνθρωποι ἀθάνατοι, ζῶντες τὸν ἐκείνων θάνατον τὸν δὲ ἐκείνων βίον τεθνεῶτες.",
+        "pages": [
+          "40"
+        ]
+      },
+      "sources_note": "Hipp. Ref. haer. ix. 10; Herakl. Alleg. Hom. 24, p. 51; Maxim. Tyr. x. 4, p. 107, xli. 4, p. 489; Lucian, Vit. auct. 14; Porph. de ant. nymph. 10; Clem. Al. Paed. iii. 1, p. 251; Philo, Leg. alleg. i. 33, p. 65, and Qu. in Gen. iv. 152, p. 360. Human and divine nature identical: Dio Cass. Frr. i.-xxxv. Ch. 30, i. 40 Dind.; Stob. Ecl. i. 39, p. 768.",
+      "critical_notes": [
+        "Hipp. reads ἀθάνατοι θνητοί, θνητοὶ ἀθάνατοι; Clement ἄνθρωποι θεοί, θεοὶ ἄνθρωποι."
+      ],
+      "translation": {
+        "text": "Gods are mortals, men are immortals, each living in the others’ death and dying in the others’ life.",
+        "pages": [
+          "41"
+        ]
+      },
+      "commentary": [
+        "Cf. Sext. Emp. Pyrrh. iii. 230, R. P. 38."
+      ]
+    },
+    {
+      "fairbanks_number": "68",
+      "spurious": false,
+      "greek": {
+        "text": "ψυχῇσι γὰρ θάνατος ὕδωρ γενέσθαι, ὕδατι δὲ θάνατος γῆν γενέσθαι· ἐκ γῆς δὲ ὕδωρ γίνεται, ἐξ ὕδατος δὲ ψυχή.",
+        "pages": [
+          "40"
+        ]
+      },
+      "sources_note": "Philo, de incorr. mundi 21, p. 509; Aristides Quint. ii. p. 106 Meib.; Clem. Al. Strom. vi. 2, p. 746; Hipp. Ref. haer. v. 16; Julian, Or. v. p. 165 D; Prokl. in Tim. p. 36 C; Olympiod. in Plat. Gorg. p. 357 Jahn; idem, p. 542.",
+      "translation": {
+        "text": "For to souls it is death to become water, and for water it is death to become earth; but water is formed from earth, and from water, soul.",
+        "pages": [
+          "41"
+        ]
+      },
+      "commentary": [
+        "Clement quotes this as borrowed from Orpheus; and Hippolytos also found it in the poets."
+      ]
+    },
+    {
+      "fairbanks_number": "69",
+      "spurious": false,
+      "greek": {
+        "text": "ὁδὸς ἄνω κάτω μία καὶ ὡυτή.",
+        "pages": [
+          "40"
+        ]
+      },
+      "sources_note": "Hipp. Ref. haer. ix. 10. Cf. Plato, Phileb. 43 A; Kleomed. π. μετεώρων i. p. 75 Bak.; Maximus Tyr. xli. 4, p. 489; Tertull. adv. Marc. ii. 28; Diog. Laer. ix. 8; Plotin. Enn. iv. 8, p. 468; Iambl. Stob. Ecl. i. 41; Hippokr. π. τροφῆς 45; Philo, de incorr. mun. 21, p. 508; and de somn. i. 24, p. 644; and de vit. Moys. i. 6, p. 85; Muson. Stob. Flor. cviii. 60; M. Antonin. vi. 17.",
+      "translation": {
+        "text": "Upward, downward, the way is one and the same.",
+        "pages": [
+          "41"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "70",
+      "spurious": false,
+      "greek": {
+        "text": "ξυνὸν ἀρχὴ καὶ πέρας.",
+        "pages": [
+          "40"
+        ]
+      },
+      "sources_note": "Porphyr. Schol. B. Il. xiv. 200, p. 392 Bek. Cf. Hippokr. π. τόπων 1, π. διαίτης 1, 19, π. τροφῆς 9. Philo, Leg. all. i. 3, p. 44; Plut. de EI 8, p. 388 C.",
+      "translation": {
+        "text": "Beginning and end are common (to both ways).",
+        "pages": [
+          "41"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "71",
+      "spurious": false,
+      "greek": {
+        "text": "ψυχῆς πείρατα οὐκ ἂν ἐξεύροιο πᾶσαν ἐπιπορευόμενος ὁδόν.",
+        "pages": [
+          "40"
+        ]
+      },
+      "sources_note": "Diog. Laer. ix. 7; Tertull. de anima 2. Cf. Hipp. Ref. haer. v. 7.",
+      "translation": {
+        "text": "The limits of the soul you could not discover, though traversing every path.",
+        "pages": [
+          "41"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "72",
+      "spurious": false,
+      "greek": {
+        "text": "ψυχῇσι τέρψις ὑγρῇσι γενέσθαι.",
+        "pages": [
+          "42"
+        ]
+      },
+      "sources_note": "Numen. Porphyr. de antro nymph. 10.",
+      "translation": {
+        "text": "It is a delight to souls to become wet.",
+        "pages": [
+          "43"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "73",
+      "spurious": false,
+      "greek": {
+        "text": "ἀνὴρ ὁκότ’ ἂν μεθύσθῃ, ἄγεται ὑπὸ παιδὸς ἀνήβου σφαλλόμενος, οὐκ ἐπαίων ὅκη βαίνει, ὑγρὴν τὴν ψυχὴν ἔχων.",
+        "pages": [
+          "42"
+        ]
+      },
+      "sources_note": "Stob. Flor. v. 120. Cf. M. Antonin. iv. 46.",
+      "translation": {
+        "text": "Whenever a man gets drunk, he is led about by a beardless boy, stumbling, not knowing whither he goes, for his soul is wet.",
+        "pages": [
+          "43"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "74",
+      "translation": {
+        "text": "The dry soul is wisest and best.",
+        "pages": [
+          "43"
+        ]
+      },
+      "commentary": [
+        "Byw. 75. A dry beam is the wisest and best soul; Fr. 76. Where the earth is dry, the soul is wisest and best.",
+        "If Fr. 74 is the genuine form, the corruptions are very early. We cannot, however, regard all three forms as genuine, and it is at least doubtful whether Fr. 75 expresses a Herakleitean idea.",
+        "Zeller and others add to Fr. 74 the rest of the phrase in Plutarch, ‘flashing through the body as lightning through the cloud.’"
+      ]
+    },
+    {
+      "fairbanks_number": "74-76",
+      "spurious": false,
+      "greek": {
+        "text": "αὔη ψυχὴ σοφωτάτη καὶ ἀρίστη.",
+        "pages": [
+          "42"
+        ]
+      },
+      "sources_note": "Plutarch, Rom. 28; Aristid. Quint. ii. p. 106; Porphyr. de antro nymph. 11; Synesius, de insomn. p. 140 A Petav.; Stob. Flor. v. 120; Glykas, Ann. i. p. 74 B; Eustath. Il. xxiii. 261, p. 1299, 17.",
+      "critical_notes": [
+        "Reading αὐγὴ ξηρὴ ψυχὴ (Bywater 75 and 76); Philo, Euseb. P. E. viii. 14, p. 399; and de prov. ii. 109, p. 117; Muson. Stob. Flor. xvii. 43; Plut. de esu carn. i. 6, p. 995 E; and de def. orac. 41, p. 432 F; Clem. Al. Paedag. ii. 2, p. 184; Galen, π. τῶν τῆς ψυχῆς ἠθῶν 5, i. p. 346 Bas.; Hermeias on Plato, Phaedr. 73; Porphyr. ἀφορμ. πρὸς τὰ νοητά 33, 78. ‘Ac suspicor illud αὐγὴ irrepsisse pro αὔη; quod aliquis exposuerit illa voce ξηρά, unde orta est illa lectio,’ Stephan. Poes. Phil. p. 139."
+      ]
+    },
+    {
+      "fairbanks_number": "77",
+      "spurious": false,
+      "greek": {
+        "text": "ἄνθρωπος, ὅκως ἐν εὐφρόνῃ φάος, ἅπτεται ἀποσβέννυται.",
+        "pages": [
+          "42"
+        ]
+      },
+      "sources_note": "Clem. Al. Strom. iv. 22, p. 628.",
+      "critical_notes": [
+        "Bywater emends the text of Clement to read: ἄνθρωπος ὅπως ἐν εὐφρόνῃ φάος ἅπτεται, ὡσαύτως ἀποθανὼν ὄψεις. ζῶν δὲ ἅπτεται τεθνεῶτος εὕδων, ἀποσβεσθεὶς ὄψεις. ἐγρηγορὼς ἅπτεται εὕδοντος, and compares Sext. Emp. Math. vii. 130; Seneca, Epist. 54."
+      ],
+      "translation": {
+        "text": "Man, like a light in the night, is kindled and put out.",
+        "pages": [
+          "43"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "78",
+      "spurious": false,
+      "greek": {
+        "text": "ταὔτ’ εἶναι ζῶν καὶ τεθνηκός, καὶ τὸ ἐγρηγορὸς καὶ τὸ καθεῦδον, καὶ νέον καὶ γηραιόν· τάδε γὰρ μεταπεσόντα ἐκεῖνά ἐστι κἀκεῖνα πάλιν μεταπεσόντα ταῦτα.",
+        "pages": [
+          "42"
+        ]
+      },
+      "sources_note": "Plut. Consol. ad Apoll. 10, p. 106 E; and de EI 18, p. 392 D. (Bernays, Rhein. Mus. vii. p. 100, thinks that more of the contents of these passages is drawn from Herakleitean sources.) Clem. Al. Strom. iv. 22, p. 628; Sext. Emp. Pyrrh. iii. 230; Tzetz. Chil. ii. 722.",
+      "translation": {
+        "text": "Life and death, and waking and sleeping, and youth and old age, are the same; for the latter change and are the former, and the former change back to the latter.",
+        "pages": [
+          "43"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "79",
+      "spurious": false,
+      "greek": {
+        "text": "αἰὼν παῖς ἐστι παίζων πεσσεύων· παιδὸς ἡ βασιληίη.",
+        "pages": [
+          "42"
+        ]
+      },
+      "sources_note": "Hipp. Ref. haer. ix. 9. Cf. Clem. Al. Paed. i. 5, p. 111; Iambl. Stob. Ecl. ii. 1, p. 12; Prokl. in Tim. 101 F; Plato, Legg. i. 644 D, x. 903 D; Philo, de vit. Moys. i. 6, p. 85; Plut. de EI 21, p. 393 E; Lucian, vit. auct. 14.",
+      "translation": {
+        "text": "Lifetime is a child playing draughts; the kingdom is a child’s.",
+        "pages": [
+          "43"
+        ]
+      },
+      "commentary": [
+        "Clement understood αἰών to be Zeus; Hippolytos made it equivalent to αἰώνιος, the eternal (king)."
+      ]
+    },
+    {
+      "fairbanks_number": "80",
+      "spurious": false,
+      "greek": {
+        "text": "ἐδιζησάμην ἐμεωυτόν.",
+        "pages": [
+          "44"
+        ]
+      },
+      "sources_note": "Plut. adv. Colot. 20, p. 1118 C; Dio Chrys. Or. 55, p. 282; Tatian, Or. ad Graec.; Diog. Laer. ix. 5; Plotin. Enn. iv. 8, p. 468; Julian, Or. vi. p. 185 A; Prokl. on Tim. 106 E; Suidas s. v. ποστοῦμος. Cf. Clem. Al. Strom. ii. 1, p. 429; Plotin. Enn. v. 9, p. 559; Hesychius ἐδίζησα.",
+      "translation": {
+        "text": "I inquired of myself.",
+        "pages": [
+          "45"
+        ]
+      },
+      "commentary": [
+        "The translation follows the sense in Diogenes; in Plutarch it is parallel with the Delphic oracle, ‘I have sought to know myself.’"
+      ]
+    },
+    {
+      "fairbanks_number": "81",
+      "spurious": false,
+      "greek": {
+        "text": "ποταμοῖσι τοῖσι αὐτοῖσι ἐμβαίνομέν τε καὶ οὐκ ἐμβαίνομεν, εἶμέν τε καὶ οὐκ εἶμεν.",
+        "pages": [
+          "44"
+        ]
+      },
+      "sources_note": "Herakl. Alleg. Hom. 24; Seneca, Epist. 58. Cf. Epicharm. Fr. B 40 Lorenz.",
+      "translation": {
+        "text": "In the same rivers we step and we do not step; we are and we are not.",
+        "pages": [
+          "45"
+        ]
+      },
+      "commentary": [
+        "Cf. Fr. 41."
+      ]
+    },
+    {
+      "fairbanks_number": "82",
+      "spurious": false,
+      "greek": {
+        "text": "κάματός ἐστι τοῖς αὐτοῖς μοχθεῖν καὶ ἄρχεσθαι.",
+        "pages": [
+          "44"
+        ]
+      },
+      "sources_note": "Plotin. Enn. ix. 8, p. 468; Iambl. Stob. Ecl. i. 41, p. 906; Aeneas Gaz. Theophrast. p. 9 Barth. Cf. Hippokr. π. διαίτης i. 15; Philo, de cherub. 26, p. 155.",
+      "translation": {
+        "text": "It is weariness to toil at the same things, and to be subject to them.",
+        "pages": [
+          "45"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "83",
+      "spurious": false,
+      "greek": {
+        "text": "μεταβάλλον ἀναπαύεται.",
+        "pages": [
+          "44"
+        ]
+      },
+      "sources_note": "Plotin. Enn. iv. 8, p. 468 and p. 473; Iambl. Stob. Ecl. i. 41, p. 906 and p. 894; Aeneas G. Theophrast. p. 9 and p. 11.",
+      "translation": {
+        "text": "Changing it finds rest.",
+        "pages": [
+          "45"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "84",
+      "spurious": false,
+      "greek": {
+        "text": "καὶ ὁ κυκεὼν διίσταται μὴ κινεόμενος.",
+        "pages": [
+          "44"
+        ]
+      },
+      "sources_note": "Theophrast. π. ἰλίγγων 9, p. 138 Wim.; Alexand. Aphr. Probl. p. 11 Usen. Cf. M. Antonin. iv. 27.",
+      "critical_notes": [
+        "MSS. Alexander, κυκλεύων and ἵσταται: Theophrast. begins the sentence with μὴ, corr. Bernays."
+      ],
+      "translation": {
+        "text": "Even a potion separates into its ingredients when it is not stirred.",
+        "pages": [
+          "45"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "85",
+      "spurious": false,
+      "greek": {
+        "text": "νέκυες κοπρίων ἐκβλητότεροι.",
+        "pages": [
+          "44"
+        ]
+      },
+      "sources_note": "Strabo, xvi. 26, p. 784; Plutarch, Qu. conv. iv. 4, p. 669 A; Pollux, Onom. v. 163; Origen, c. Cels. v. 14, p. 247 (quoting Celsus, v. 24, p. 253); Julian, Or. vii. p. 226 C. Cf. Philo, de profug. ii. p. 555; Plotin. Enn. v. 1, p. 483; Schol. V. ad Il. xxiv. 54 (= Eustath. ad Il. p. 1338, 47); Epictet. Diss. ii. 4, 5.",
+      "translation": {
+        "text": "Corpses are more fit to be thrown away than dung.",
+        "pages": [
+          "45"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "86",
+      "spurious": false,
+      "greek": {
+        "text": "γενόμενοι ζώειν ἐθέλουσι μόρους τ’ ἔχειν· [μᾶλλον δὲ ἀναπαύεσθαι,] καὶ παῖδας καταλείπουσι μόρους γενέσθαι.",
+        "pages": [
+          "44"
+        ]
+      },
+      "sources_note": "Clem. Al. Strom. iii. 3, p. 516. Mullach assigns the bracketed words to Clement.",
+      "translation": {
+        "text": "Being born they wish to live and to meet death, [or rather to find rest,] and they leave behind children to die.",
+        "pages": [
+          "45"
+        ]
+      },
+      "commentary": [
+        "87. Thirty years make a generation, according to Herakleitos. 88. Not without reason does Herakleitos call a month a generation. 89. A man may become a grandfather in thirty years."
+      ]
+    },
+    {
+      "fairbanks_number": "87-89",
+      "sources_note": "Plut. de orac. def. 11, p. 415 E, and cf. Plac. phil. 24, p. 909; Censorin. de D. N. 17; Io. Lydus, de mensibus iii. 10, p. 37, ed. Bonn (Crameri A. P. i. p. 324); cf. Philo, Qu. in gen. ii. 5, p. 82. These passages do not yield any definite fragment of Herakleitos."
+    },
+    {
+      "fairbanks_number": "90",
+      "spurious": false,
+      "greek": {
+        "text": "τοὺς καθεύδοντας ἐργάτας εἶναι [καὶ συνεργοὺς] τῶν ἐν τῷ κόσμῳ γινομένων.",
+        "pages": [
+          "44"
+        ]
+      },
+      "sources_note": "M. Antonin. vi. 42. Pfleiderer rejects καὶ συνεργοὺς.",
+      "translation": {
+        "text": "The sleeping are workmen (and fellow-workers) in what happens in the world.",
+        "pages": [
+          "45"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "91",
+      "spurious": false,
+      "greek": {
+        "text": "ξυνόν ἐστι πᾶσι τὸ φρονέειν. ξὺν νόῳ λέγοντας ἰσχυρίζεσθαι χρὴ τῷ ξυνῷ πάντων, ὅκωσπερ νόμῳ πόλις καὶ πολὺ ἰσχυροτέρως. τρέφονται γὰρ πάντες οἱ ἀνθρώπειοι νόμοι ὑπὸ ἑνὸς τοῦ θείου· κρατέει γὰρ τοσοῦτον ὁκόσον ἐθέλει καὶ ἐξαρκέει πᾶσι καὶ περιγίνεται.",
+        "pages": [
+          "46"
+        ]
+      },
+      "sources_note": "Stob. Flor. iii. 84. Cf. Kleanth. H. Zeus 24; Hippokr. π. τροφῆς 15; Plut. de Isid. 45, p. 369 A; Plotin. Enn. vi. 5, p. 668; Empedokles, v. 231 Stn.",
+      "translation": {
+        "text": "Understanding is common to all. It is necessary for those who speak with intelligence to hold fast to the common element of all, as a city holds fast to law, and much more strongly. For all human laws are nourished by one which is divine, and it has power so much as it will; and it suffices for all things and more than suffices.",
+        "pages": [
+          "47"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "92",
+      "spurious": false,
+      "greek": {
+        "text": "τοῦ λόγου δ’ ἐόντος ξυνοῦ, ζώουσι οἱ πολλοὶ ὡς ἰδίην ἔχοντες φρόνησιν.",
+        "pages": [
+          "46"
+        ]
+      },
+      "sources_note": "Sext. Emp. Math. vii. 133, where the quotation is apparently longer. Burnett, 140, n. 35, acutely suggests φρονέειν for λόγου.",
+      "translation": {
+        "text": "And though reason is common, most people live as though they had an understanding peculiar to themselves.",
+        "pages": [
+          "47"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "93",
+      "spurious": false,
+      "greek": {
+        "text": "ᾧ μάλιστα διηνεκέως ὁμιλέουσι, τούτῳ διαφέρονται.",
+        "pages": [
+          "46"
+        ]
+      },
+      "sources_note": "M. Antonin. iv. 46.",
+      "translation": {
+        "text": "With what they most constantly associate, with this they are at variance.",
+        "pages": [
+          "47"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "94",
+      "spurious": false,
+      "greek": {
+        "text": "οὐ δεῖ ὥσπερ καθεύδοντας ποιεῖν καὶ λέγειν.",
+        "pages": [
+          "46"
+        ]
+      },
+      "sources_note": "M. Antonin. iv. 46.",
+      "translation": {
+        "text": "It is not meet to act and speak like men asleep.",
+        "pages": [
+          "47"
+        ]
+      },
+      "commentary": [
+        "Cf. Fr. 2 and 90."
+      ]
+    },
+    {
+      "fairbanks_number": "95",
+      "spurious": false,
+      "greek": {
+        "text": "τοῖς ἐγρηγορόσιν ἕνα καὶ κοινὸν κόσμον εἶναι, τῶν δὲ κοιμωμένων ἕκαστον εἰς ἴδιον ἀποστρέφεσθαι.",
+        "pages": [
+          "46"
+        ]
+      },
+      "sources_note": "Plut. de superst. 3, p. 166 C. Cf. Hippolyt. Ref. haer. vi. 26; Iambl. Protrept. 21, p. 132 Arcer. The form is Plutarch’s.",
+      "translation": {
+        "text": "They that are awake have one world in common, but of the sleeping each turns aside into a world of his own.",
+        "pages": [
+          "47"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "96",
+      "spurious": false,
+      "greek": {
+        "text": "ἦθος ἀνθρώπειον μὲν οὐκ ἔχει γνώμας, θεῖον δὲ ἔχει.",
+        "pages": [
+          "46"
+        ]
+      },
+      "sources_note": "Origen, c. Cels. vi. 12, p. 291.",
+      "translation": {
+        "text": "For human nature has not wisdom, but divine nature has.",
+        "pages": [
+          "47"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "97",
+      "spurious": false,
+      "greek": {
+        "text": "ἀνὴρ νήπιος ἤκουσε πρὸς δαίμονος ὅκωσπερ παῖς πρὸς ἀνδρός.",
+        "pages": [
+          "46"
+        ]
+      },
+      "sources_note": "Origen, c. Cels. vi. 12, p. 291. Cf. M. Antonin. iv. 46 Bern.",
+      "critical_notes": [
+        "δαήμονος E. Petersen, Hermes, 1879, xiv. 304."
+      ],
+      "translation": {
+        "text": "Man is called a baby by god, even as a child is by man.",
+        "pages": [
+          "47"
+        ]
+      },
+      "commentary": [
+        "The translation is Burnett’s, following the suggestion of Petersen in Hermes xiv. 1879, p. 304.",
+        "Fr. 98. And does not Herakleitos, whom you bring forward, say this very thing, that the wisest of men will appear as an ape before God, both in wisdom and in beauty and in all other respects? Fr. 99. You are ignorant, sir, of that fine saying of Herakleitos, that the most beautiful of apes is ugly in comparison with beings of another kind, and the most beautiful of earthen pots is ugly in comparison with maidenkind, as Hippias the wise man says."
+      ]
+    },
+    {
+      "fairbanks_number": "98",
+      "sources_note": "Plato, Hipp. Maj. 289 B. Cf. M. Antonin. iv. 16."
+    },
+    {
+      "fairbanks_number": "99",
+      "sources_note": "Ibid. 289 A. The words of Herakleitos cannot be restored. Cf. Plotin. Ennead. vi. p. 626; Arist. Top. iii. 2, 117 b 118."
+    },
+    {
+      "fairbanks_number": "100",
+      "spurious": false,
+      "greek": {
+        "text": "μάχεσθαι χρὴ τὸν δῆμον ὑπὲρ τοῦ νόμου ὅκως ὑπὲρ τείχεος.",
+        "pages": [
+          "46"
+        ]
+      },
+      "sources_note": "Diog. Laer. ix. 2.",
+      "translation": {
+        "text": "The people ought to fight for their law as for a wall.",
+        "pages": [
+          "47"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "101",
+      "spurious": false,
+      "greek": {
+        "text": "μόροι μέζονες μέζονας μοίρας λαγχάνουσι.",
+        "pages": [
+          "48"
+        ]
+      },
+      "sources_note": "Clem. Al. Strom. iv. 7, p. 586; Theodor. Ther. viii. p. 117, 33. Cf. Hipp. Ref. haer. 8. Theodor. reads μόνοι.",
+      "translation": {
+        "text": "Greater deaths gain greater portions.",
+        "pages": [
+          "49"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "102",
+      "spurious": false,
+      "greek": {
+        "text": "ἀρηιφάτους θεοὶ τιμῶσι καὶ ἄνθρωποι.",
+        "pages": [
+          "48"
+        ]
+      },
+      "sources_note": "Clem. Al. Strom. iv. 4, p. 571; Theodor. Ther. viii. p. 117, 33.",
+      "translation": {
+        "text": "Gods and men honour those slain in battle.",
+        "pages": [
+          "49"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "103",
+      "spurious": false,
+      "greek": {
+        "text": "ὕβριν χρὴ σβεννύειν ἢ πυρκαιήν.",
+        "pages": [
+          "48"
+        ]
+      },
+      "sources_note": "Diog. Laer. ix. 2. M Cobet σβεννύναι, L σβεννύην.",
+      "translation": {
+        "text": "Wantonness must be quenched more than a conflagration.",
+        "pages": [
+          "49"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "104",
+      "spurious": false,
+      "greek": {
+        "text": "ἀνθρώποισι γίνεσθαι ὁκόσα θέλουσι οὐκ ἄμεινον. νοῦσος ὑγίειαν ἐποίησε ἡδὺ καὶ ἀγαθόν, λιμὸς κόρον, κάματος ἀνάπαυσιν.",
+        "pages": [
+          "48"
+        ]
+      },
+      "sources_note": "Stob. Flor. iii. 83, 4. Cf. εὐαρέστησις, Clem. Al. Strom. ii. 21, p. 497; Theodor. Ther. xi. p. 152, 25.",
+      "translation": {
+        "text": "It is not good for men to have whatever they want. Disease makes health sweet and good; hunger, satiety; toil, rest.",
+        "pages": [
+          "49"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "105",
+      "spurious": false,
+      "greek": {
+        "text": "θυμῷ μάχεσθαι χαλεπόν· ὅ τι γὰρ ἂν χρηίζῃ γίνεσθαι, ψυχῆς ὠνέεται.",
+        "pages": [
+          "48"
+        ]
+      },
+      "sources_note": "Arist. Eth. Nic. ii. 2, p. 1105 a 8; and Eth. Eud. ii. 7, p. 1223 b 22; and Pol. v. 11, p. 1315 a 29; Plut. de cohib. ira 9, p. 457 D; and Erot. 11, p. 755 D; Iambl. Protrep. p. 140 Arc.; and Coriol. 22.",
+      "translation": {
+        "text": "It is hard to contend with passion; for whatever it desires to get it buys at the cost of soul.",
+        "pages": [
+          "49"
+        ]
+      },
+      "commentary": [
+        "106. It is the part of all men to know themselves and to be temperate. 107. To be temperate is the greatest virtue; and it is wisdom to speak the truth and to act according to nature with understanding."
+      ]
+    },
+    {
+      "fairbanks_number": "106",
+      "spurious": false,
+      "greek": {
+        "text": "†ἀνθρώποισι πᾶσι μέτεστι γιγνώσκειν ἑαυτοὺς καὶ σωφρονεῖν†.",
+        "pages": [
+          "48"
+        ]
+      },
+      "sources_note": "Stob. Flor. v. 119. Neither this nor the following fragment can be regarded as genuine."
+    },
+    {
+      "fairbanks_number": "107",
+      "spurious": false,
+      "greek": {
+        "text": "†σωφρονεῖν ἀρετὴ μεγίστη· καὶ σοφίη ἀληθέα λέγειν καὶ ποιεῖν κατὰ φύσιν ἐπαίοντας†.",
+        "pages": [
+          "48"
+        ]
+      },
+      "sources_note": "Stob. Flor. iii. 84."
+    },
+    {
+      "fairbanks_number": "108",
+      "sources_note": "Plut. qu. conv. iii. proœm. p. 644 F; and de audien. 12, p. 43 D; and virt. doc. posse 2, p. 439 D; Stob. Flor. xviii. 32.",
+      "translation": {
+        "text": "It is better to conceal stupidity, but it is an effort in time of relaxation and over the wine.",
+        "pages": [
+          "49"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "108-109",
+      "spurious": false,
+      "greek": {
+        "text": "ἀμαθίην ἄμεινον κρύπτειν· ἔργον δὲ ἐν ἀνέσει καὶ παρ’ οἶνον.",
+        "pages": [
+          "48"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "109",
+      "sources_note": "Stob. Flor. iii. 82 κρύπτειν ἀμαθίην κρέσσον ἢ ἐς τὸ μέσον φέρειν. A variation of 108.",
+      "translation": {
+        "text": "It is better to conceal ignorance than to put it forth into the midst.",
+        "pages": [
+          "49"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "110",
+      "spurious": false,
+      "greek": {
+        "text": "νόμος καὶ βουλῇ πείθεσθαι ἑνός.",
+        "pages": [
+          "48"
+        ]
+      },
+      "sources_note": "Clem. Al. Strom. v. 14, p. 718 (Euseb. P. E. xiii. 13, p. 681).",
+      "critical_notes": [
+        "Euseb. βουλῇ, Clem. βουλὴ. καί is suspicious."
+      ],
+      "translation": {
+        "text": "It is law to obey the counsel of one.",
+        "pages": [
+          "49"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "111",
+      "spurious": false,
+      "greek": {
+        "text": "τίς γὰρ αὐτῶν νόος ἢ φρήν; [δήμων] ἀοιδοῖσι ἕπονται καὶ διδασκάλῳ χρέωνται ὁμίλῳ, οὐκ εἰδότες ὅτι πολλοὶ κακοὶ, ὀλίγοι δὲ ἀγαθοί. αἱρεῦνται γὰρ ἓν ἀντία πάντων οἱ ἄριστοι, κλέος ἀέναον θνητῶν, οἱ δὲ πολλοὶ κεκόρηνται ὅκωσπερ κτήνεα.",
+        "pages": [
+          "50"
+        ]
+      },
+      "sources_note": "Clem. Al. Strom. v. 9, p. 682; and iv. 7, p. 586; Prokl. on Alkib. p. 255 Creuz, ii. 525 Cous. Clement omits first clause; Proklos ends with ἀγαθοί.",
+      "critical_notes": [
+        "Some MSS. omit αὐτῶν; Prokl. αἰδοῦς ἠπιόων τε καὶ διδασκάλῳ χρειῶν τε ὁμίλῳ οὐκ. Clem. καὶ νόμοισι χρέεσθαι ὁμίλῳ εἰδότας. MSS. p. 682 ἐναντία. Restored by Bernays, Heraclit. i. p. 34."
+      ],
+      "translation": {
+        "text": "For what sense or understanding have they? They follow the bards and employ the crowd as their teacher, not knowing that many are bad and few good. For the very best choose one thing before all others, immortal glory among mortals, while the masses eat their fill like cattle.",
+        "pages": [
+          "51"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "112",
+      "spurious": false,
+      "greek": {
+        "text": "ἐν Πριήνῃ Βίας ἐγένετο ὁ Τευτάμεω οὗ πλέων λόγος ἢ τῶν ἄλλων.",
+        "pages": [
+          "50"
+        ]
+      },
+      "sources_note": "Diog. Laer. i. 88.",
+      "translation": {
+        "text": "In Priene was born Bias son of Teutamas, who is of more account than the rest.",
+        "pages": [
+          "51"
+        ]
+      },
+      "commentary": [
+        "Diogenes adds the apothegm ‘most men are bad.’"
+      ]
+    },
+    {
+      "fairbanks_number": "113",
+      "spurious": false,
+      "greek": {
+        "text": "εἷς ἐμοὶ μύριοι, ἐὰν ἄριστοις ᾖ.",
+        "pages": [
+          "50"
+        ]
+      },
+      "sources_note": "Galen, π. διαγνώσεως σφυγμῶν I. I. iii. p. 53 ed. Bas.; Symmachus, Epist. ix. 115 (105 Paris 1604); Theod. Prod. in Lazerii Misc. i. p. 20; and Tetrastich. in Basil. i. (fol. κ 2 vers. ed. Bas.); Diog. Laer. ix. 16; Cicero, ad Att. xvi. 11; Cf. Seneca, Ep. 7.",
+      "translation": {
+        "text": "To me one man is ten thousand if he be the best.",
+        "pages": [
+          "51"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "114",
+      "spurious": false,
+      "greek": {
+        "text": "ἄξιον Ἐφεσίοις ἡβηδὸν ἀπάγξασθαι πᾶσι καὶ τοῖς ἀνήβοις τὴν πόλιν καταλιπεῖν, οἵτινες Ἑρμόδωρον ἄνδρα ἑωυτῶν ὀνήιστον ἐξέβαλον, φάντες· ἡμέων μηδὲ εἷς ὀνήιστος ἔστω, εἰ δὲ μή, ἄλλῃ δὲ καὶ μετ’ ἄλλων.",
+        "pages": [
+          "50"
+        ]
+      },
+      "sources_note": "Strabo, xiv. 25, p. 642; Cicero, Tusc. v. 105; Muson., Stob. Flor. xl. 9; Laer. Diog. ix. 2; Iambl. de vita Pyth. 30, p. 154 Arc. Cf. Lucian vit. auct. 14.",
+      "translation": {
+        "text": "The Ephesians deserve to be hanged, every one that is a man grown, and the youth to abandon the city, for they cast out Hermodoros the best man among them, saying:—Let no one among us be best, and if one be best, let him be so elsewhere and among others.",
+        "pages": [
+          "51"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "115",
+      "spurious": false,
+      "greek": {
+        "text": "κύνες καὶ βαύζουσι ὃν ἂν μὴ γινώσκωσι.",
+        "pages": [
+          "50"
+        ]
+      },
+      "sources_note": "Plut. An seni sit ger. resp. vii. p. 787.",
+      "translation": {
+        "text": "Dogs also bark at those they do not know.",
+        "pages": [
+          "51"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "116",
+      "spurious": false,
+      "greek": {
+        "text": "ἀπιστίῃ διαφυγγάνει μὴ γινώσκεσθαι.",
+        "pages": [
+          "50"
+        ]
+      },
+      "sources_note": "Plut. Coriol. 38; Clem. Al. Strom. v. 13, p. 699. Clem. ἀπιστίη.",
+      "translation": {
+        "text": "As the result of incredulity (divine things) miss being known.",
+        "pages": [
+          "51"
+        ]
+      },
+      "commentary": [
+        "Either because men are incredulous, or the things incredible. Cf. Zeller, Phil. Gr. i.⁴ 574 A 2. Gomperz combined this with fragment 10."
+      ]
+    },
+    {
+      "fairbanks_number": "117",
+      "spurious": false,
+      "greek": {
+        "text": "βλὰξ ἄνθρωπος ἐπὶ παντὶ λόγῳ ἐπτοῆσθαι φιλέει.",
+        "pages": [
+          "50"
+        ]
+      },
+      "sources_note": "Plutarch, de audiendo 7, p. 41 A; de aud. poet., p. 28 D.",
+      "translation": {
+        "text": "The fool is wont to be in a flutter at every word.",
+        "pages": [
+          "51"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "118",
+      "spurious": false,
+      "greek": {
+        "text": "δοκεόντων ὁ δοκιμώτατος γινώσκει φυλάσσειν· καὶ μέντοι καὶ δίκη καταλήψεται ψευδέων τέκτονας καὶ μάρτυρας.",
+        "pages": [
+          "50"
+        ]
+      },
+      "sources_note": "Clem. Al. Strom. v. 1, p. 649. Bergk φλυάσσειν, Bernays Bywater πλάσσειν.",
+      "translation": {
+        "text": "The most esteemed of those in estimation knows how to be on his guard; yet truly justice shall overtake forgers of lies and witnesses to them.",
+        "pages": [
+          "51"
+        ]
+      },
+      "commentary": [
+        "If the reference is to Homer, read πλάσσειν, ‘knows how to create myths.’"
+      ]
+    },
+    {
+      "fairbanks_number": "119",
+      "spurious": false,
+      "greek": {
+        "text": "τὸν Ὅμηρον ἄξιον ἐκ τῶν ἀγώνων ἐκβάλλεσθαι καὶ ῥαπίζεσθαι, καὶ Ἀρχίλοχον ὁμοίως.",
+        "pages": [
+          "52"
+        ]
+      },
+      "sources_note": "Diog. Laer. ix. 1. Schleiermacher attributes to H. on the basis of Schol. Ven. A. on Iliad xviii. 251 Eustath. 1142, 5; Bywater suggests Herakleides and compares Eust. p. 705, 60, and Achilles Tat. Isag. p. 124 B Petav.",
+      "translation": {
+        "text": "(He used to say that) Homer deserved to be cast out of the lists and flogged, and Archilochos likewise.",
+        "pages": [
+          "53"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "120",
+      "sources_note": "Seneca, Ep. 12 ‘Unus dies par omni est.’ The Greek cannot be restored from Plutarch, Camill. 19 φύσιν ἡμέρας ἁπάσης μίαν οὖσαν.",
+      "translation": {
+        "text": "One day is equal to every other.",
+        "pages": [
+          "53"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "121",
+      "spurious": false,
+      "greek": {
+        "text": "ἦθος ἀνθρώπῳ δαίμων.",
+        "pages": [
+          "52"
+        ]
+      },
+      "sources_note": "Plutarch, Qu. Plat. i. 2, 999 E; Alex. Aphrod. de fato 6, p. 16 (de anima ii. 48, p. 150); Stob. Flor. civ. 23. Cf. Pseudo-Herakl. Ep. 9.",
+      "translation": {
+        "text": "Character is a man’s guardian divinity.",
+        "pages": [
+          "53"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "122",
+      "spurious": false,
+      "greek": {
+        "text": "ἀνθρώπους μένει τελευτήσαντας ἅσσα οὐκ ἔλπονται οὐδὲ δοκέουσι.",
+        "pages": [
+          "52"
+        ]
+      },
+      "sources_note": "Clem. Al. Strom. iv. 22, p. 630; Protrept. 2, p. 18 (Euseb. P. E. ii. 3, p. 66); Theodoret. Ther. viii. p. 118, 1. Cf. Themist. (Plut.) in Stob. Flor. cxx. 28.",
+      "translation": {
+        "text": "There awaits men at death what they do not expect or think.",
+        "pages": [
+          "53"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "123",
+      "spurious": false,
+      "greek": {
+        "text": "ἔνθα †δεόντι† ἐπανίστασθαι καὶ φύλακας γίνεσθαι ἐγερτὶ ζώντων καὶ νεκρῶν.",
+        "pages": [
+          "52"
+        ]
+      },
+      "sources_note": "Hippolyt. Ref. haer. ix. 10; the fragment is quoted to show that Herakleitos believes in the resurrection of the flesh, and recognises that god is the cause of this resurrection. Cf. Clem. Al. Strom. v. 1, p. 649.",
+      "critical_notes": [
+        "Sauppe suggests ἔνθα θεὸν δεῖ ... φύλακα, Bernays ἔνθαδε ἐόντας: MSS. ἐγερτιζόντων, corr. Bernays. Schuster suggests δαίμων ἐθέλει ἔνθαδε ἐόντι ἐπιίστασθαι καὶ φυλακὸς κ. τ. λ."
+      ],
+      "translation": {
+        "text": "Then [it is necessary] that God raise them up, and that they become guardians of the living and the dead.",
+        "pages": [
+          "53"
+        ]
+      },
+      "commentary": [
+        "Or adopting Sauppe’s conjectures in full ‘that he become a watchful guardian....’"
+      ]
+    },
+    {
+      "fairbanks_number": "124",
+      "spurious": false,
+      "greek": {
+        "text": "νυκτιπόλοι, μάγοι, βάκχοι, λῆναι, μύσται.",
+        "pages": [
+          "52"
+        ]
+      },
+      "sources_note": "Clem. Al. Protrept. 2, p. 18 (Euseb. P. E. ii. 3, p. 66).",
+      "translation": {
+        "text": "Night-walkers, wizards, bacchanals, revellers, sharers in the mysteries.",
+        "pages": [
+          "53"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "125",
+      "spurious": false,
+      "greek": {
+        "text": "τὰ γὰρ νομιζόμενα κατ’ ἀνθρώπους μυστήρια ἀνιερωστὶ μυεῦνται.",
+        "pages": [
+          "52"
+        ]
+      },
+      "sources_note": "Clem. Al. Protrept. 2. p. 19 (Euseb. P. E. ii. p. 67). Bywater compares Arnobius adv. nat. v. 29.",
+      "translation": {
+        "text": "For what are esteemed mysteries among men they celebrate in an unholy way.",
+        "pages": [
+          "53"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "126",
+      "same_as": "130b",
+      "sources_note": "(v. 130.)"
+    },
+    {
+      "fairbanks_number": "127",
+      "spurious": false,
+      "greek": {
+        "text": "εἰ μὴ γὰρ Διονύσῳ πομπὴν ἐποιεῦντο καὶ ὕμνεον ᾆσμα αἰδοίοισι, ἀναιδέστατα εἴργαστ’ ἄν· ὡυτὸς δὲ Ἄιδης καὶ Διόνυσος, ὅτεῳ μαίνονται καὶ ληναίζουσι.",
+        "pages": [
+          "52"
+        ]
+      },
+      "sources_note": "Clem. Al. Protrept. 2, p. 30. MSS. ἐποιοῦντο, corr. Lobeck: MSS. εἴργασται, corr. Schleierm. Clem. Al. ὅτεῳ, Plutarch, de Isid. 28, p. 362 A ὅτε οὖν ... ληραίνουσιν.",
+      "translation": {
+        "text": "For if it were not to Dionysos that they made the procession and sang the song with phallic symbols, their deeds would indeed be most shameful; but Hades and Dionysos are the same, to whomever they go mad and share the revel.",
+        "pages": [
+          "53"
+        ]
+      },
+      "commentary": [
+        "128. I distinguish two kinds of sacrifices; those of men altogether purified, which would occur rarely, as Herakleitos says, in the case of a single individual, or of some very few men easily counted; secondly, those that are material and corporeal and composite through change, such as are in harmony with those who are still restrained by the body."
+      ]
+    },
+    {
+      "fairbanks_number": "128",
+      "sources_note": "Iamblich. de Myst. v. 15. The Greek text cannot be restored."
+    },
+    {
+      "fairbanks_number": "129",
+      "spurious": false,
+      "greek": {
+        "text": "ἄκεα.",
+        "pages": [
+          "54"
+        ]
+      },
+      "sources_note": "Iamblich. de Myst. i. 11.",
+      "translation": {
+        "text": "(Herakleitos fittingly called religious rites) cures (for the soul).",
+        "pages": [
+          "55"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "130",
+      "spurious": false,
+      "greek": {
+        "text": "καθαίρονται δὲ αἵματι μιαινόμενοι ὥσπερ ἂν εἴ τις ἐς πηλὸν ἐμβὰς πηλῷ ἀπονίζοιτο. μαίνεσθαι δ’ ἂν δοκοίη, εἴ τις αὐτὸν ἀνθρώπων ἐπιφράσαιτο οὕτω ποιέοντα. καὶ τοῖς ἀγάλμασι τουτέοισι εὔχονται, ὁκοῖον εἴ τις τοῖς δόμοισι λεσχηνεύοιτο, οὔ τι γινώσκων θεοὺς οὐδ’ ἥρωας οἵτινές εἰσι.",
+        "pages": [
+          "54"
+        ]
+      },
+      "sources_note": "Greg. Naz. Or. xxv. (xxiii.) 15, p. 466, ed. Par. 1778 πηλῷ πηλὸν καθαιρόντων. Elias Cretensis on the Gregory passage (cod. Vat. Pii II. 6, fol. 90 r) gives first thirteen words (Byw. 130). Cf. Apollonius, Ep. 27. Byw. 126, the last sentence, from Origen, c. Cels. i. 5, p. 6 (quoting Celsus); and in part vii. 62, p. 384, Clem. Al. Prot. 4, p. 44. The whole passage, lacking the last eight words, is published by Neumann, Hermes xv. 1880, p. 605 (cf. also xvi. 159), from fol. 83 a of a MS. entitled Χρησμοὶ θεῶν (containing also works ascribed to Justin Martyr) formerly in the Strassburg library.",
+      "critical_notes": [
+        "This same MS. gives the following fragment, the last clauses of which Neumann joins to the passage as given in the text: δαιμόνων ἀγάλμασιν εὔχονται οὐκ ἀκούουσιν, ὥσπερ ἀκούοιεν, οὐκ ἀποδιδοῦσιν, ὥσπερ οὐκ ἀπαιτοῖεν."
+      ],
+      "translation": {
+        "text": "They purify themselves by defiling themselves with blood, as if one who had stepped into the mud were to wash it off with mud. If any one of men should observe him doing so, he would think he was insane. And to these images they pray, just as if one were to converse with men’s houses, for they know not what gods and heroes are.",
+        "pages": [
+          "55"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "130a",
+      "spurious": false,
+      "greek": {
+        "text": "εἰ θεοί εἰσι, ἵνα τί θρηνέετε αὐτούς; εἰ δὲ θρηνέετε αὐτοὺς, μηκέτι τούτους ἡγέεσθε θεούς.",
+        "pages": [
+          "54"
+        ]
+      },
+      "sources_note": "Given by Neumann from the Strassburg MS. just referred to. The saying is attributed to Xenophanes by Aristotle, Rhet. 23; 1400 b 5 and Plutarch, v. infra, p. 78.",
+      "translation": {
+        "text": "If they are gods, why do ye lament them? And if ye lament them, no longer consider them gods.",
+        "pages": [
+          "55"
+        ]
+      },
+      "commentary": [
+        "The fragment in the critical notes reads: ‘To images of gods they pray, to those who do not hear, as though they might hear; to those who do not answer, as though they might not make request.’"
+      ]
+    },
+    {
+      "fairbanks_number": "131",
+      "spurious": true,
+      "greek": {
+        "text": "πάντα ψυχῶν εἶναι καὶ δαιμόνων πλήρη.",
+        "pages": [
+          "54"
+        ]
+      },
+      "sources_note": "Diog. Laer. ix. 7.",
+      "translation": {
+        "text": "All things are full of souls and of divine spirits.",
+        "pages": [
+          "55"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "132",
+      "spurious": true,
+      "greek": {
+        "text": "τήν τε οἴησιν ἱερὰν νόσον ἔλεγε καὶ τὴν ὅρασιν ψεύδεσθαι.",
+        "pages": [
+          "54"
+        ]
+      },
+      "sources_note": "Diog. Laer. ix. 7. Cf. Floril. Monac. 195, p. 282.",
+      "translation": {
+        "text": "He was wont to say that false opinion is a sacred disease, and that vision is deceitful.",
+        "pages": [
+          "55"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "133",
+      "spurious": true,
+      "greek": {
+        "text": "ἐγκαλυπτέος ἕκαστος ὁ ματαίως ἐν δόξῃ γενόμενος.",
+        "pages": [
+          "54"
+        ]
+      },
+      "sources_note": "Apollonius, Ep. 18.",
+      "translation": {
+        "text": "Each one who has come to be esteemed without due grounds, ought to hide his face.",
+        "pages": [
+          "55"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "134",
+      "spurious": true,
+      "greek": {
+        "text": "οἴησις προκοπῆς ἐγκοπὴ προκοπῆς.",
+        "pages": [
+          "56"
+        ]
+      },
+      "sources_note": "Floril. Monac. 199, p. 283. Cf. Philo, ap. Ioan. Dam. S. P. 693 E, fr. p. 652 Mang. Stob. Flor. iv. 88 credits it to Bion; Maxim. Conf. Serm. 34, p. 624 Combef.",
+      "translation": {
+        "text": "False opinion of progress is the stoppage of progress.",
+        "pages": [
+          "55"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "135",
+      "spurious": true,
+      "greek": {
+        "text": "τὴν παιδείαν ἕτερον ἥλιον εἶναι τοῖς πεπαιδευμένοις.",
+        "pages": [
+          "56"
+        ]
+      },
+      "sources_note": "Floril. Monac. 200, p. 283.",
+      "translation": {
+        "text": "Their education is a second sun to those that have been educated.",
+        "pages": [
+          "55"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "136",
+      "spurious": true,
+      "greek": {
+        "text": "ἡ εὔκαιρος χάρις λιμῷ καθάπερ τροφὴ ἁρμόττουσα τὴν τῆς ψυχῆς ἔνδειαν ἰᾶται.",
+        "pages": [
+          "56"
+        ]
+      },
+      "sources_note": "Maximus Conf. Serm. 8, p. 557.",
+      "translation": {
+        "text": "As food is timely in famine, so opportune favour heals the need of the soul.",
+        "pages": [
+          "55"
+        ]
+      }
+    },
+    {
+      "fairbanks_number": "137",
+      "spurious": true,
+      "greek": {
+        "text": "συντομωτάτην ὁδὸν ὁ αὐτὸς ἔλεγεν εἰς εὐδοξίαν τὸ γενέσθαι ἀγαθόν.",
+        "pages": [
+          "56"
+        ]
+      },
+      "sources_note": "Maximus Conf. Serm. 46, p. 646.",
+      "translation": {
+        "text": "The same one was wont to say that the shortest way to glory was to become good.",
+        "pages": [
+          "55"
+        ]
+      },
+      "commentary": [
+        "138. Timaios wrote thus: So Pythagoras does not appear to have discovered the true art of words, nor yet the one accused by Herakleitos, but Herakleitos himself is the one who is the pretender."
+      ]
+    },
+    {
+      "fairbanks_number": "138",
+      "sources_note": "Schol. ad Eurip. Hek. 184, i. p. 254 Dind."
+    }
+  ]
+}

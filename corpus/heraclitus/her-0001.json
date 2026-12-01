@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "her-0001",
+  "author": "Heraclitus",
+  "references": {
+    "dk": "22 B 50",
+    "kahn": null,
+    "other": [
+      { "system": "Diels 1922 (4th ed.), as printed", "ref": "12 B 50" },
+      { "system": "Bywater 1877", "ref": "1" },
+      { "system": "Burnet 1920 (follows Bywater)", "ref": "1" },
+      { "system": "Fairbanks 1898", "ref": "1" }
+    ]
+  },
+  "greek": {
+    "text": "οὐκ ἐμεῦ ἀλλὰ τοῦ λόγου ἀκούσαντας ὁμολογέειν σοφόν ἐστι, ἓν πάντα εἶναι.",
+    "source": {
+      "edition": "Arthur Fairbanks, The First Philosophers of Greece: An Edition and Translation of the Remaining Fragments of the Pre-Sokratic Philosophers, London: Kegan Paul, Trench, Trübner & Co., 1898",
+      "page_or_section": "p. 24, fr. 1",
+      "url": "https://archive.org/details/firstphilosopher00fair/page/24/mode/1up"
+    },
+    "rights": {
+      "status": "public_domain",
+      "statement": "Ancient text as edited by Arthur Fairbanks (1898), who states that his Greek text of Herakleitos is based on Bywater's edition (Oxford, 1877) with minor departures noted in his critical notes. Arthur Fairbanks (1864–1944). Published 1898, before 1931: public domain in the US. Author died 1944: life + 70 expired in the EU and UK. Text taken from the Project Gutenberg transcription (eBook #78670); only the public-domain text is used, not the Project Gutenberg trademark or licence wrapper.",
+      "licence": null
+    }
+  },
+  "translations": [
+    {
+      "lang": "en",
+      "text": "It is wise to hearken, not to me, but to my Word, and to confess that all things are one.",
+      "translator": "John Burnet",
+      "publication": "Early Greek Philosophy, 3rd edition, London, 1920",
+      "year": 1920,
+      "source_url": "https://archive.org/details/earlygreekphilos00burnrich/page/132/mode/1up",
+      "rights": {
+        "status": "public_domain",
+        "statement": "John Burnet (d. 1928). Published in 1920, before 1931: public domain in the US. Author died 1928: life + 70 expired in the EU and UK.",
+        "licence": null
+      },
+      "is_paraphrase": false
+    },
+    {
+      "lang": "en",
+      "text": "Not on my authority, but on that of truth, it is wise for you to accept the fact that all things are one.",
+      "translator": "Arthur Fairbanks",
+      "publication": "The First Philosophers of Greece, London, 1898, p. 25",
+      "year": 1898,
+      "source_url": "https://archive.org/details/firstphilosopher00fair/page/25/mode/1up",
+      "rights": {
+        "status": "public_domain",
+        "statement": "Arthur Fairbanks (1864–1944). Published 1898, before 1931: public domain in the US. Author died 1944: life + 70 expired in the EU and UK. Text taken from the Project Gutenberg transcription (eBook #78670); only the public-domain text is used, not the Project Gutenberg trademark or licence wrapper.",
+        "licence": null
+      },
+      "is_paraphrase": false
+    }
+  ],
+  "textual_notes": [
+    {
+      "kind": "attribution",
+      "text": "Preserved by Hippolytus, Refutatio IX 9.",
+      "source": "Diels 1922, p. 87, fr. 50 (\"Hippol. refut. IX 9\")"
+    },
+    {
+      "kind": "variant",
+      "text": "Burnet reports that both Bywater and Diels adopt Bergk's conjecture λόγου for the transmitted δόγματος, and Miller's εἶναι for εἰδέναι.",
+      "source": "Burnet 1920, p. 132, n. 6"
+    },
+    {
+      "kind": "uncertainty",
+      "text": "Burnet's \"Word\" renders λόγος. Burnet himself says the λόγος is primarily Heraclitus's own discourse, which \"as he is a prophet, we may call his 'Word'\", and rejects \"reason\" and Johannine readings. Other translators differ.",
+      "source": "Burnet 1920, p. 133, n. 1"
+    },
+    {
+      "kind": "attribution",
+      "text": "Hipp. Ref. haer. ix. 9 (cf. Philo, Leg. all. iii. 3, p. 88).",
+      "source": "Fairbanks 1898, Sources and Critical Notes, fr. 1"
+    },
+    {
+      "kind": "variant",
+      "text": "λόγου Bernays, δόγματος MS., Bgk.: εἶναι Miller, εἰδέναι MS., Bern. Bgk.",
+      "source": "Fairbanks 1898, Sources and Critical Notes, fr. 1"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_on": null,
+    "notes": "To do before verification: (1) compare the Greek letter by letter with the scan (https://archive.org/details/firstphilosopher00fair/page/24/mode/1up), including accents, breathings and punctuation; (2) compare the Fairbanks translation with the scan (https://archive.org/details/firstphilosopher00fair/page/25/mode/1up); (3) check the English against the page image, especially the comma after 'me', which is in the scan's OCR but was missing from the first draft; (4) check the Greek words in the variant note against Burnet's footnote image, because the OCR there is garbled; (5) the two variant notes disagree: Burnet credits λόγου to Bergk, Fairbanks credits it to Bernays and lists Bergk as keeping δόγματος; check both footnote images and keep the disagreement visible rather than resolving it silently; (6) the Diels attribution note and DK reference stay valid, but the Greek is now Fairbanks's (after Bywater), not Diels's; (7) a second person checks all of the above."
+  },
+  "history": [
+    { "date": "2026-11-30", "change": "Initial draft: Burnet translation entered by hand." },
+    { "date": "2026-11-30", "change": "Added DK/Bywater references, Greek source, rights statements and sourced textual notes; translation year corrected from 1892 to 1920 to match the cited scan." },
+    { "date": "2026-12-01", "change": "Greek source switched from Diels 1922 (placeholder, never transcribed) to Fairbanks 1898 fr. 1, taken from the Project Gutenberg transcription (eBook #78670). Added the Fairbanks translation, Fairbanks reference and Fairbanks's source and critical notes." }
+  ]
+}
