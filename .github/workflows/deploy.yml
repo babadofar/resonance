@@ -1,0 +1,63 @@
+# Builds the public site (verified corpus records only) and publishes it to GitHub Pages.
+# Requires Settings → Pages → Build and deployment → Source: "GitHub Actions".
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One deployment at a time; a newer push replaces a queued one, but a running
+# deployment is allowed to finish.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Type check
+        run: npm run check
+
+      - name: Unit tests (selection, locking, corpus validation)
+        run: npm test
+
+      - name: Corpus authoring tool tests
+        run: python3 -I -m unittest discover -s tools/corpus
+
+      - name: Build public site (verified records only)
+        run: npm run build
+        env:
+          BASE_PATH: /${{ github.event.repository.name }}
+          # Never publish drafts, even if this variable is set elsewhere.
+          RESONANCE_INCLUDE_DRAFTS: '0'
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: build
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
