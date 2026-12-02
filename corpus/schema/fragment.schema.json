@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://resonance.invalid/corpus/fragment.schema.json",
+  "title": "Resonance corpus fragment record (schema_version 1)",
+  "description": "Shape of corpus/<author>/<id>.json, per docs/adr/0003-corpus-record-format.md. Cross-record rules (unique ids, id = filename) and the rules for 'verified' records are enforced in code (src/lib/corpus/validate.ts) because they cannot be fully expressed here.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "id", "author", "references", "greek", "translations", "textual_notes", "review", "history"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "id": { "type": "string", "pattern": "^[a-z]{3}-[0-9]{4}$" },
+    "author": { "type": "string", "minLength": 1 },
+    "references": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["dk", "kahn", "other"],
+      "properties": {
+        "dk": { "type": ["string", "null"], "pattern": "^[0-9]+ [AB] [0-9]+[a-z]?$" },
+        "kahn": { "type": ["string", "null"], "minLength": 1 },
+        "other": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["system", "ref"],
+            "properties": {
+              "system": { "type": "string", "minLength": 1 },
+              "ref": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    },
+    "greek": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "source", "rights"],
+      "properties": {
+        "text": { "type": "string", "minLength": 1 },
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["edition", "page_or_section", "url"],
+          "properties": {
+            "edition": { "type": "string", "minLength": 1 },
+            "page_or_section": { "type": "string", "minLength": 1 },
+            "url": { "type": ["string", "null"], "pattern": "^https://" }
+          }
+        },
+        "rights": { "$ref": "#/$defs/rights" }
+      }
+    },
+    "translations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["lang", "text", "translator", "publication", "year", "source_url", "rights", "is_paraphrase"],
+        "properties": {
+          "lang": { "type": "string", "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]+)*$" },
+          "text": { "type": "string", "minLength": 1 },
+          "translator": { "type": "string", "minLength": 1 },
+          "publication": { "type": "string", "minLength": 1 },
+          "year": { "type": ["integer", "null"] },
+          "source_url": { "type": ["string", "null"], "pattern": "^https://" },
+          "rights": { "$ref": "#/$defs/rights" },
+          "is_paraphrase": { "type": "boolean" }
+        }
+      }
+    },
+    "textual_notes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kind", "text", "source"],
+        "properties": {
+          "kind": { "enum": ["variant", "attribution", "uncertainty"] },
+          "text": { "type": "string", "minLength": 1 },
+          "source": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "reviewed_by", "reviewed_on", "notes"],
+      "properties": {
+        "status": { "enum": ["draft", "verified", "withdrawn"] },
+        "reviewed_by": { "type": ["string", "null"], "minLength": 1 },
+        "reviewed_on": { "type": ["string", "null"], "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "notes": { "type": "string" }
+      }
+    },
+    "history": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["date", "change"],
+        "properties": {
+          "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+          "change": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "rights": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "statement", "licence"],
+      "properties": {
+        "status": { "enum": ["public_domain", "licensed", "permission_granted", "project_original", "unknown"] },
+        "statement": { "type": "string", "minLength": 1 },
+        "licence": { "type": ["string", "null"] }
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+/* Palette and proportions carried over from prototype/resonance.html. */
+:root {
+	--bg: #101311;
+	--surface: #191d19;
+	--control: #242923;
+	--text: #e9dfca;
+	--text-greek: #d4c8aa;
+	--muted: #b9b3a4;
+	--accent: #d9c49a;
+	--on-accent: #141713;
+	--rule: #48483e;
+	--border: #77725f;
+
+	--serif: 'Gentium Plus', Georgia, 'Times New Roman', serif;
+	--sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+	--measure: 38rem;
+
+	color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	-webkit-text-size-adjust: 100%;
+	text-size-adjust: 100%;
+}
+
+body {
+	margin: 0;
+	background: var(--bg);
+	color: var(--text);
+	font-family: var(--serif);
+	font-size: 1.125rem;
+	line-height: 1.6;
+	font-kerning: normal;
+}
+
+a {
+	color: var(--accent);
+	text-underline-offset: 0.15em;
+}
+
+:focus-visible {
+	outline: 2px solid var(--text);
+	outline-offset: 3px;
+}
+
+button,
+select {
+	font: 0.875rem/1.2 var(--sans);
+	letter-spacing: 0.02em;
+	color: var(--text);
+	background: var(--control);
+	border: 1px solid var(--border);
+	border-radius: 8px;
+	padding: 0.75rem 0.9rem;
+	min-height: 44px;
+	cursor: pointer;
+}
+
+button[aria-pressed='true'] {
+	background: var(--accent);
+	color: var(--on-accent);
+	border-color: var(--accent);
+}
+
+.visually-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+	border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation: none !important;
+		transition: none !important;
+		scroll-behavior: auto !important;
+	}
+}

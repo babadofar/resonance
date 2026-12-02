@@ -38,7 +38,26 @@ See [roadmap](docs/ROADMAP.md) and [architecture](docs/ARCHITECTURE.md).
 
 ## Development
 
-This repository starts with foundational documents. No framework has been scaffolded yet. Coding agents should read [AGENTS.md](AGENTS.md) and [CLAUDE.md](CLAUDE.md) before making changes.
+Coding agents should read [AGENTS.md](AGENTS.md) and [CLAUDE.md](CLAUDE.md) before making changes.
+
+The client is a static SvelteKit app at the repository root. It needs Node 22 or later.
+
+```sh
+npm install
+npm run dev                               # dev server; shows draft records, marked "Draft"
+npm run dev -- --host                     # the same, reachable from a phone on your network
+npm test                                  # unit tests, including validation of the real corpus
+npm run check                             # type checking
+npm run build                             # public build in build/: verified records only
+RESONANCE_INCLUDE_DRAFTS=1 npm run build  # build including drafts, for checking on a device
+```
+
+Code layout:
+
+- **Corpus:** `corpus/heraclitus/*.json`, validated at build time against `corpus/schema/fragment.schema.json` (ADR-0003). An invalid record fails the build.
+- **Domain logic:** plain TypeScript with no framework code, in `src/lib/encounter/` (selection and locking) and `src/lib/corpus/` (types and validation).
+- **Presentation:** `src/lib/components/` and `src/routes/`.
+- **Authoring tools:** see [tools/corpus/README.md](tools/corpus/README.md).
 
 Contributions should preserve philosophical autonomy, accessibility, privacy, and textual integrity. Do not add AI-generated "original Greek" or unverified quotations to the corpus.
 
