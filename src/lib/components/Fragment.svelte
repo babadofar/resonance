@@ -6,7 +6,8 @@
 		record: FragmentRecord;
 		locked: boolean;
 		showGreek: boolean;
-		onToggleLock: () => void;
+		/** Omitted when locking would have no effect (nothing else to draw). */
+		onToggleLock?: () => void;
 	}
 
 	let { record, locked, showGreek, onToggleLock }: Props = $props();
@@ -27,10 +28,12 @@
 			{label}
 			{#if isDraft}<span class="draft">Draft · unverified</span>{/if}
 		</p>
-		<button type="button" class="lock" aria-pressed={locked} onclick={onToggleLock}>
-			<span aria-hidden="true">{locked ? '●' : '○'}</span>
-			{locked ? 'Locked' : 'Lock'}<span class="visually-hidden">: {label}</span>
-		</button>
+		{#if onToggleLock}
+			<button type="button" class="lock" aria-pressed={locked} onclick={onToggleLock}>
+				<span aria-hidden="true">{locked ? '●' : '○'}</span>
+				{locked ? 'Locked' : 'Lock'}<span class="visually-hidden">: {label}</span>
+			</button>
+		{/if}
 	</div>
 
 	{#if translation}

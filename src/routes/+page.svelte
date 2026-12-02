@@ -16,10 +16,14 @@
 
 	const byId = $derived(new Map(data.fragments.map((f) => [f.id, f])));
 	const pool = $derived(data.fragments.map((f) => f.id));
+	// Sizes the pool can fill, and whether a new draw could show anything new.
+	// With a tiny corpus (e.g. one verified fragment) these controls are hidden.
+	const sizeOptions = $derived([2, 3].filter((n) => clampSize(n, pool.length) === n));
 	const draftCount = $derived(data.fragments.filter((f) => f.review.status !== 'verified').length);
 
 	let size = $state(3);
 	let encounter: Encounter = $state([]);
+	const canShuffle = $derived(pool.length > encounter.length);
 	let showGreek = $state(false);
 	let status = $state('');
 
@@ -85,14 +89,18 @@
 		</p>
 	{:else}
 		<div class="controls">
-			<label for="count" class="muted">Fragments</label>
-			<select id="count" value={String(size)} onchange={changeSize}>
-				{#each [2, 3].filter((n) => clampSize(n, pool.length) === n) as n (n)}
-					<option value={String(n)}>{n}</option>
-				{/each}
-			</select>
+			{#if sizeOptions.length > 1}
+				<label for="count" class="muted">Fragments</label>
+				<select id="count" value={String(size)} onchange={changeSize}>
+					{#each sizeOptions as n (n)}
+						<option value={String(n)}>{n}</option>
+					{/each}
+				</select>
+			{/if}
 			<button type="button" aria-pressed={showGreek} onclick={() => (showGreek = !showGreek)}>Greek</button>
-			<button type="button" class="primary" onclick={newEncounter}>New encounter <span aria-hidden="true">↻</span></button>
+			{#if canShuffle}
+				<button type="button" class="primary" onclick={newEncounter}>New encounter <span aria-hidden="true">↻</span></button>
+			{/if}
 		</div>
 
 		<p class="status" role="status">{status}</p>
@@ -101,7 +109,12 @@
 			{#each encounter as slot, i (slot.id)}
 				{@const record = byId.get(slot.id)}
 				{#if record}
-					<Fragment {record} locked={slot.locked} {showGreek} onToggleLock={() => lock(i)} />
+					<Fragment
+						{record}
+						locked={slot.locked}
+						{showGreek}
+						onToggleLock={canShuffle ? () => lock(i) : undefined}
+					/>
 				{/if}
 			{/each}
 		</section>
